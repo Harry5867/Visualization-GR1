@@ -56,13 +56,6 @@
     "focus": false
   },
   {
-    "title": "Kiểm chứng sau xử lý và độ nhạy",
-    "text": "Kết quả lưu: trước/sau 50.000 dòng, loại 0. Bộ validate_orders tự viết kiểm tra khóa, miền số và ngày, không gọi Pandera. Do đó đổi tên nhãn “Pandera gate” trên phần trình bày thành kiểm tra schema/quy tắc. Phân tích độ nhạy loại In Transit/Failed cho 54,92% so với 56,32%; không đồng nhất bộ lọc này với chỉ giữ trạng thái Delivered. Thứ hạng thời tiết không đổi. Cần ghi cả giá trị thay đổi và kết luận còn giữ.",
-    "source": "Nguồn: notebook cell 7, 31, 33, 38 · Chưa tái chạy CSV trong phiên thiết kế.",
-    "suggested_seconds": 25,
-    "focus": true
-  },
-  {
     "title": "Phân phối lệch: đọc cả trung vị",
     "text": "Cân nặng và giá trị đơn dùng trục log, thể hiện dồn ở sàn 0,10 kg và 10 USD. Tách mô tả hình dạng khỏi quyết định xử lý. Báo cáo trung vị bên cạnh trung bình, không xem trung bình là trường hợp điển hình cho mọi đơn.",
     "source": "Nguồn: notebook cell 40–42 · 6 biến số học.",
@@ -94,13 +87,6 @@
     "title": "Các biến ngoài mười câu hỏi",
     "text": "Giữ cả các biến chưa được câu hỏi bắt buộc khai thác. Kết quả cho số lần giao p≈0,035 chưa đạt ngưỡng Bonferroni của phân tích. Hai nhóm còn lại chưa cho tín hiệu rõ trong mẫu; không kết luận chúng luôn không có tác động.",
     "source": "Nguồn: notebook cell 49–51 · delivery_attempts, payment_method, customer_segment.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
-    "title": "Tạo biến một lần, dùng thống nhất",
-    "text": "Phân biệt 30 cột thô, 2 cột xử lý trả hàng tạo ở cell33, và 16 đặc trưng mới. Kết quả cuối là 50.000×48. Sáu biến SLA, sáu biến kinh tế đơn vị, hai biến thời gian/kho và hai biến thời tiết/xử lý kho. Việc định nghĩa chung tránh mỗi câu tự tính giao trễ theo một cách.",
-    "source": "Nguồn: notebook cell 33, 53–55 · Các trường hiển thị là ví dụ tiêu biểu.",
     "suggested_seconds": 30,
     "focus": false
   },

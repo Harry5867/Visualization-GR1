@@ -1,9 +1,9 @@
 {
   "version": "2026-11-26-light-full",
-  "slide_count": 43,
-  "focus_count": 22,
-  "focus_seconds": 645,
-  "full_suggested_seconds": 1275,
+  "slide_count": 41,
+  "focus_count": 21,
+  "focus_seconds": 620,
+  "full_suggested_seconds": 1220,
   "backgrounds": [
     "#FFFFFF",
     "#F3F6FA"
@@ -340,16 +340,6 @@
     },
     {
       "number": 9,
-      "title": "Kiểm chứng sau xử lý và độ nhạy",
-      "chapter": "Kiểm tra và làm sạch",
-      "question": null,
-      "focus": true,
-      "seconds": 25,
-      "stages": 2,
-      "class": ""
-    },
-    {
-      "number": 10,
       "title": "Phân phối lệch: đọc cả trung vị",
       "chapter": "EDA",
       "question": null,
@@ -359,7 +349,7 @@
       "class": ""
     },
     {
-      "number": 11,
+      "number": 10,
       "title": "Tương quan Pearson và Spearman",
       "chapter": "EDA",
       "question": null,
@@ -369,7 +359,7 @@
       "class": ""
     },
     {
-      "number": 12,
+      "number": 11,
       "title": "Cơ cấu các nhóm đơn hàng",
       "chapter": "EDA",
       "question": null,
@@ -379,7 +369,7 @@
       "class": ""
     },
     {
-      "number": 13,
+      "number": 12,
       "title": "Liên kết phân loại với giao trễ",
       "chapter": "EDA",
       "question": null,
@@ -389,7 +379,7 @@
       "class": ""
     },
     {
-      "number": 14,
+      "number": 13,
       "title": "Các biến ngoài mười câu hỏi",
       "chapter": "EDA",
       "question": null,
@@ -399,17 +389,7 @@
       "class": ""
     },
     {
-      "number": 15,
-      "title": "Tạo biến một lần, dùng thống nhất",
-      "chapter": "EDA và đặc trưng",
-      "question": null,
-      "focus": false,
-      "seconds": 30,
-      "stages": 2,
-      "class": "tint"
-    },
-    {
-      "number": 16,
+      "number": 14,
       "title": "56,32% đơn giao trễ",
       "chapter": "Câu 1–2",
       "question": 1,
@@ -419,7 +399,7 @@
       "class": ""
     },
     {
-      "number": 17,
+      "number": 15,
       "title": "Xu hướng tháng và hiệu ứng lịch",
       "chapter": "CÂU 2",
       "question": 2,
@@ -429,7 +409,7 @@
       "class": ""
     },
     {
-      "number": 18,
+      "number": 16,
       "title": "Chuẩn hóa theo ngày trước khi so tháng",
       "chapter": "CÂU 2",
       "question": 2,
@@ -439,7 +419,7 @@
       "class": ""
     },
     {
-      "number": 19,
+      "number": 17,
       "title": "Giá giữa các hãng khá gần nhau",
       "chapter": "CÂU 3",
       "question": 3,
@@ -449,7 +429,7 @@
       "class": ""
     },
     {
-      "number": 20,
+      "number": 18,
       "title": "Cùng phương thức, giá còn khác nhau?",
       "chapter": "CÂU 3",
       "question": 3,
@@ -459,7 +439,7 @@
       "class": ""
     },
     {
-      "number": 21,
+      "number": 19,
       "title": "Chênh 18,4 điểm phần trăm giữa hãng",
       "chapter": "CÂU 3",
       "question": 3,
@@ -469,7 +449,7 @@
       "class": ""
     },
     {
-      "number": 22,
+      "number": 20,
       "title": "Cơ cấu đơn khó có giải thích thứ hạng?",
       "chapter": "CÂU 3",
       "question": 3,
@@ -479,7 +459,7 @@
       "class": ""
     },
     {
-      "number": 23,
+      "number": 21,
       "title": "Chi phí của một đơn đúng hạn",
       "chapter": "CÂU 3",
       "question": 3,
@@ -489,7 +469,7 @@
       "class": ""
     },
     {
-      "number": 24,
+      "number": 22,
       "title": "Thực tế vượt cam kết ở mọi phương thức",
       "chapter": "CÂU 4",
       "question": 4,
@@ -499,7 +479,7 @@
       "class": ""
     },
     {
-      "number": 25,
+      "number": 23,
       "title": "Trung bình che giấu phần đuôi trễ",
       "chapter": "CÂU 4",
       "question": 4,
@@ -509,7 +489,7 @@
       "class": ""
     },
     {
-      "number": 26,
+      "number": 24,
       "title": "Tỷ lệ trễ và độ trễ khi đã trễ",
       "chapter": "CÂU 4",
       "question": 4,
@@ -519,7 +499,7 @@
       "class": ""
     },
     {
-      "number": 27,
+      "number": 25,
       "title": "Thời tiết làm rủi ro theo phương thức khác nhau",
       "chapter": "CÂU 4",
       "question": 4,
@@ -529,7 +509,7 @@
       "class": ""
     },
     {
-      "number": 28,
+      "number": 26,
       "title": "Trả thêm phí có mua được độ tin cậy?",
       "chapter": "CÂU 4",
       "question": 4,
@@ -539,7 +519,7 @@
       "class": ""
     },
     {
-      "number": 29,
+      "number": 27,
       "title": "Ngày đệm SLA và đánh đổi cần thử nghiệm",
       "chapter": "Câu 4",
       "question": 4,
@@ -549,7 +529,7 @@
       "class": ""
     },
     {
-      "number": 30,
+      "number": 28,
       "title": "Chênh lệch giữa các kho tương đối nhỏ",
       "chapter": "CÂU 5",
       "question": 5,
@@ -559,7 +539,7 @@
       "class": ""
     },
     {
-      "number": 31,
+      "number": 29,
       "title": "Thời tiết và trải nghiệm giao hàng",
       "chapter": "CÂU 6",
       "question": 6,
@@ -569,7 +549,7 @@
       "class": ""
     },
     {
-      "number": 32,
+      "number": 30,
       "title": "Phân tầng đánh giá theo đúng hạn và trễ",
       "chapter": "CÂU 6",
       "question": 6,
@@ -579,7 +559,7 @@
       "class": ""
     },
     {
-      "number": 33,
+      "number": 31,
       "title": "Khoảng cách liên hệ mạnh với phí",
       "chapter": "CÂU 7",
       "question": 7,
@@ -589,7 +569,7 @@
       "class": ""
     },
     {
-      "number": 34,
+      "number": 32,
       "title": "Trả hàng và cơ cấu lý do",
       "chapter": "CÂU 8",
       "question": 8,
@@ -599,7 +579,7 @@
       "class": ""
     },
     {
-      "number": 35,
+      "number": 33,
       "title": "Địa bàn rủi ro: Nam Á và Brazil",
       "chapter": "CÂU 9",
       "question": 9,
@@ -609,7 +589,7 @@
       "class": ""
     },
     {
-      "number": 36,
+      "number": 34,
       "title": "Xếp hạng thành phố có độ bất định",
       "chapter": "Câu 9",
       "question": 9,
@@ -619,7 +599,7 @@
       "class": ""
     },
     {
-      "number": 37,
+      "number": 35,
       "title": "Địa lý trong cùng phương thức",
       "chapter": "CÂU 9",
       "question": 9,
@@ -629,7 +609,7 @@
       "class": ""
     },
     {
-      "number": 38,
+      "number": 36,
       "title": "Dashboard chẩn đoán và mô phỏng",
       "chapter": "CÂU 10",
       "question": 10,
@@ -639,7 +619,7 @@
       "class": "original-dashboard"
     },
     {
-      "number": 39,
+      "number": 37,
       "title": "Ba giải pháp và điều kiện kiểm chứng",
       "chapter": "Câu 10",
       "question": 10,
@@ -649,7 +629,7 @@
       "class": ""
     },
     {
-      "number": 40,
+      "number": 38,
       "title": "Độ nhạy của các giả định",
       "chapter": "CÂU 10",
       "question": 10,
@@ -659,7 +639,7 @@
       "class": ""
     },
     {
-      "number": 41,
+      "number": 39,
       "title": "Từ mô phỏng đến thử nghiệm vận hành",
       "chapter": "Câu 10",
       "question": 10,
@@ -669,7 +649,7 @@
       "class": "tint"
     },
     {
-      "number": 42,
+      "number": 40,
       "title": "Kết luận và phạm vi áp dụng",
       "chapter": "Kết luận và nguồn",
       "question": null,
@@ -679,7 +659,7 @@
       "class": "tint"
     },
     {
-      "number": 43,
+      "number": 41,
       "title": "Nguồn dữ liệu và tài liệu tham khảo",
       "chapter": "Kết luận và nguồn",
       "question": null,
