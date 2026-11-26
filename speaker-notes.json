@@ -107,16 +107,9 @@
   {
     "title": "56,32% đơn giao trễ",
     "text": "Bốn KPI đầu trả lời trực tiếp Câu 1; hàng dưới giữ thêm tỷ lệ trễ, trả hàng, đánh giá và phí lớn hơn giá trị. Đi kèm trung vị và P90 để tránh chỉ đọc trung bình. Hiệu ứng đếm chỉ là trình bày; các giá trị cuối khớp đầu ra đã lưu. Tỷ lệ phí/giá trị 67,74% không tự suy ra biên lợi nhuận.",
-    "source": "Nguồn: notebook cell 59–61 · Tiền tệ làm tròn; ảnh dashboard gốc ở trang kế tiếp.",
+    "source": "Nguồn: notebook cell 59–61 · Tiền tệ làm tròn.",
     "suggested_seconds": 35,
     "focus": true
-  },
-  {
-    "title": "Hồ sơ KPI đầy đủ từ notebook",
-    "text": "Trang tham chiếu đầy đủ cho người phụ trách Câu 1. Đối chiếu bản KPI trực quan trước đó với hình gốc, bao gồm các chi tiết nhỏ ở chân thẻ. Cùng một bộ số liệu, không là kết quả phân tích mới.",
-    "source": "Nguồn: notebook cell 60 · 8 thẻ KPI gốc, không vẽ lại.",
-    "suggested_seconds": 30,
-    "focus": false
   },
   {
     "title": "Xu hướng tháng và hiệu ứng lịch",

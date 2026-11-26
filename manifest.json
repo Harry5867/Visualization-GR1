@@ -1,9 +1,9 @@
 {
   "version": "2026-11-26-light-full",
-  "slide_count": 44,
+  "slide_count": 43,
   "focus_count": 22,
   "focus_seconds": 645,
-  "full_suggested_seconds": 1305,
+  "full_suggested_seconds": 1275,
   "backgrounds": [
     "#FFFFFF",
     "#F3F6FA"
@@ -16,7 +16,7 @@
   "csv_rerun": false,
   "synthetic_data": true,
   "original_figures_archived": 30,
-  "original_figures_presented": 29,
+  "original_figures_presented": 28,
   "original_images_unchanged": true,
   "figure_inventory": [
     {
@@ -77,14 +77,6 @@
     },
     {
       "slide": 17,
-      "cell": 60,
-      "output": 0,
-      "asset": "assets/charts/cell-060-0.png",
-      "sha256": "52b91fb5bb3673bd9097d71c953f9d1b9f741067242330289050b7b20fff6511",
-      "original_unchanged": true
-    },
-    {
-      "slide": 18,
       "cell": 64,
       "output": 0,
       "asset": "assets/charts/cell-064-0.png",
@@ -92,7 +84,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 19,
+      "slide": 18,
       "cell": 66,
       "output": 0,
       "asset": "assets/charts/cell-066-0.png",
@@ -100,7 +92,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 20,
+      "slide": 19,
       "cell": 70,
       "output": 0,
       "asset": "assets/charts/cell-070-0.png",
@@ -108,7 +100,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 21,
+      "slide": 20,
       "cell": 72,
       "output": 0,
       "asset": "assets/charts/cell-072-0.png",
@@ -116,7 +108,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 22,
+      "slide": 21,
       "cell": 74,
       "output": 0,
       "asset": "assets/charts/cell-074-0.png",
@@ -124,7 +116,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 23,
+      "slide": 22,
       "cell": 78,
       "output": 0,
       "asset": "assets/charts/cell-078-0.png",
@@ -132,7 +124,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 24,
+      "slide": 23,
       "cell": 80,
       "output": 0,
       "asset": "assets/charts/cell-080-0.png",
@@ -140,7 +132,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 25,
+      "slide": 24,
       "cell": 87,
       "output": 0,
       "asset": "assets/charts/cell-087-0.png",
@@ -148,7 +140,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 26,
+      "slide": 25,
       "cell": 89,
       "output": 1,
       "asset": "assets/charts/cell-089-1.png",
@@ -156,7 +148,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 27,
+      "slide": 26,
       "cell": 91,
       "output": 0,
       "asset": "assets/charts/cell-091-0.png",
@@ -164,7 +156,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 28,
+      "slide": 27,
       "cell": 91,
       "output": 1,
       "asset": "assets/charts/cell-091-1.png",
@@ -172,7 +164,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 29,
+      "slide": 28,
       "cell": 93,
       "output": 0,
       "asset": "assets/charts/cell-093-0.png",
@@ -180,7 +172,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 31,
+      "slide": 30,
       "cell": 100,
       "output": 0,
       "asset": "assets/charts/cell-100-0.png",
@@ -188,7 +180,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 32,
+      "slide": 31,
       "cell": 104,
       "output": 0,
       "asset": "assets/charts/cell-104-0.png",
@@ -196,7 +188,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 33,
+      "slide": 32,
       "cell": 107,
       "output": 1,
       "asset": "assets/charts/cell-107-1.png",
@@ -204,7 +196,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 34,
+      "slide": 33,
       "cell": 111,
       "output": 0,
       "asset": "assets/charts/cell-111-0.png",
@@ -212,7 +204,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 35,
+      "slide": 34,
       "cell": 115,
       "output": 0,
       "asset": "assets/charts/cell-115-0.png",
@@ -220,7 +212,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 36,
+      "slide": 35,
       "cell": 121,
       "output": 0,
       "asset": "assets/charts/cell-121-0.png",
@@ -228,7 +220,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 38,
+      "slide": 37,
       "cell": 125,
       "output": 1,
       "asset": "assets/charts/cell-125-1.png",
@@ -236,7 +228,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 39,
+      "slide": 38,
       "cell": 130,
       "output": 0,
       "asset": "assets/charts/cell-130-0.png",
@@ -244,7 +236,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 41,
+      "slide": 40,
       "cell": 132,
       "output": 0,
       "asset": "assets/charts/cell-132-0.png",
@@ -253,6 +245,11 @@
     }
   ],
   "excluded_figures": [
+    {
+      "cell": 60,
+      "file": "cell-060-0.png",
+      "reason": "Hình KPI được lưu để đối chiếu số liệu Câu 1."
+    },
     {
       "cell": 123,
       "file": "cell-123-0.png",
@@ -423,16 +420,6 @@
     },
     {
       "number": 17,
-      "title": "Hồ sơ KPI đầy đủ từ notebook",
-      "chapter": "CÂU 1",
-      "question": 1,
-      "focus": false,
-      "seconds": 30,
-      "stages": 2,
-      "class": ""
-    },
-    {
-      "number": 18,
       "title": "Xu hướng tháng và hiệu ứng lịch",
       "chapter": "CÂU 2",
       "question": 2,
@@ -442,7 +429,7 @@
       "class": ""
     },
     {
-      "number": 19,
+      "number": 18,
       "title": "Chuẩn hóa theo ngày trước khi so tháng",
       "chapter": "CÂU 2",
       "question": 2,
@@ -452,7 +439,7 @@
       "class": ""
     },
     {
-      "number": 20,
+      "number": 19,
       "title": "Giá giữa các hãng khá gần nhau",
       "chapter": "CÂU 3",
       "question": 3,
@@ -462,7 +449,7 @@
       "class": ""
     },
     {
-      "number": 21,
+      "number": 20,
       "title": "Cùng phương thức, giá còn khác nhau?",
       "chapter": "CÂU 3",
       "question": 3,
@@ -472,7 +459,7 @@
       "class": ""
     },
     {
-      "number": 22,
+      "number": 21,
       "title": "Chênh 18,4 điểm phần trăm giữa hãng",
       "chapter": "CÂU 3",
       "question": 3,
@@ -482,7 +469,7 @@
       "class": ""
     },
     {
-      "number": 23,
+      "number": 22,
       "title": "Cơ cấu đơn khó có giải thích thứ hạng?",
       "chapter": "CÂU 3",
       "question": 3,
@@ -492,7 +479,7 @@
       "class": ""
     },
     {
-      "number": 24,
+      "number": 23,
       "title": "Chi phí của một đơn đúng hạn",
       "chapter": "CÂU 3",
       "question": 3,
@@ -502,7 +489,7 @@
       "class": ""
     },
     {
-      "number": 25,
+      "number": 24,
       "title": "Thực tế vượt cam kết ở mọi phương thức",
       "chapter": "CÂU 4",
       "question": 4,
@@ -512,7 +499,7 @@
       "class": ""
     },
     {
-      "number": 26,
+      "number": 25,
       "title": "Trung bình che giấu phần đuôi trễ",
       "chapter": "CÂU 4",
       "question": 4,
@@ -522,7 +509,7 @@
       "class": ""
     },
     {
-      "number": 27,
+      "number": 26,
       "title": "Tỷ lệ trễ và độ trễ khi đã trễ",
       "chapter": "CÂU 4",
       "question": 4,
@@ -532,7 +519,7 @@
       "class": ""
     },
     {
-      "number": 28,
+      "number": 27,
       "title": "Thời tiết làm rủi ro theo phương thức khác nhau",
       "chapter": "CÂU 4",
       "question": 4,
@@ -542,7 +529,7 @@
       "class": ""
     },
     {
-      "number": 29,
+      "number": 28,
       "title": "Trả thêm phí có mua được độ tin cậy?",
       "chapter": "CÂU 4",
       "question": 4,
@@ -552,7 +539,7 @@
       "class": ""
     },
     {
-      "number": 30,
+      "number": 29,
       "title": "Ngày đệm SLA và đánh đổi cần thử nghiệm",
       "chapter": "Câu 4",
       "question": 4,
@@ -562,7 +549,7 @@
       "class": ""
     },
     {
-      "number": 31,
+      "number": 30,
       "title": "Chênh lệch giữa các kho tương đối nhỏ",
       "chapter": "CÂU 5",
       "question": 5,
@@ -572,7 +559,7 @@
       "class": ""
     },
     {
-      "number": 32,
+      "number": 31,
       "title": "Thời tiết và trải nghiệm giao hàng",
       "chapter": "CÂU 6",
       "question": 6,
@@ -582,7 +569,7 @@
       "class": ""
     },
     {
-      "number": 33,
+      "number": 32,
       "title": "Phân tầng đánh giá theo đúng hạn và trễ",
       "chapter": "CÂU 6",
       "question": 6,
@@ -592,7 +579,7 @@
       "class": ""
     },
     {
-      "number": 34,
+      "number": 33,
       "title": "Khoảng cách liên hệ mạnh với phí",
       "chapter": "CÂU 7",
       "question": 7,
@@ -602,7 +589,7 @@
       "class": ""
     },
     {
-      "number": 35,
+      "number": 34,
       "title": "Trả hàng và cơ cấu lý do",
       "chapter": "CÂU 8",
       "question": 8,
@@ -612,7 +599,7 @@
       "class": ""
     },
     {
-      "number": 36,
+      "number": 35,
       "title": "Địa bàn rủi ro: Nam Á và Brazil",
       "chapter": "CÂU 9",
       "question": 9,
@@ -622,7 +609,7 @@
       "class": ""
     },
     {
-      "number": 37,
+      "number": 36,
       "title": "Xếp hạng thành phố có độ bất định",
       "chapter": "Câu 9",
       "question": 9,
@@ -632,7 +619,7 @@
       "class": ""
     },
     {
-      "number": 38,
+      "number": 37,
       "title": "Địa lý trong cùng phương thức",
       "chapter": "CÂU 9",
       "question": 9,
@@ -642,7 +629,7 @@
       "class": ""
     },
     {
-      "number": 39,
+      "number": 38,
       "title": "Dashboard chẩn đoán và mô phỏng",
       "chapter": "CÂU 10",
       "question": 10,
@@ -652,7 +639,7 @@
       "class": "original-dashboard"
     },
     {
-      "number": 40,
+      "number": 39,
       "title": "Ba giải pháp và điều kiện kiểm chứng",
       "chapter": "Câu 10",
       "question": 10,
@@ -662,7 +649,7 @@
       "class": ""
     },
     {
-      "number": 41,
+      "number": 40,
       "title": "Độ nhạy của các giả định",
       "chapter": "CÂU 10",
       "question": 10,
@@ -672,7 +659,7 @@
       "class": ""
     },
     {
-      "number": 42,
+      "number": 41,
       "title": "Từ mô phỏng đến thử nghiệm vận hành",
       "chapter": "Câu 10",
       "question": 10,
@@ -682,7 +669,7 @@
       "class": "tint"
     },
     {
-      "number": 43,
+      "number": 42,
       "title": "Kết luận và phạm vi áp dụng",
       "chapter": "Kết luận và nguồn",
       "question": null,
@@ -692,7 +679,7 @@
       "class": "tint"
     },
     {
-      "number": 44,
+      "number": 43,
       "title": "Nguồn dữ liệu và tài liệu tham khảo",
       "chapter": "Kết luận và nguồn",
       "question": null,

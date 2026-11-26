@@ -6,7 +6,7 @@ Slide nhóm về trực quan hóa dữ liệu giao vận thương mại điện 
 
 **[Mở slide trực tuyến](https://harry5867.github.io/Visualization-GR1/)**
 
-- Bản đầy đủ: 44 slide, toàn bộ nền sáng.
+- Bản đầy đủ: 43 slide, toàn bộ nền sáng.
 - Luồng 10–12 phút: 22 slide, chọn trong mục lục bằng phím **O**.
 - Bấm biểu đồ để phóng to hình gốc; có chế độ 1:1.
 - Mở `index.html` để xem offline; thư mục `assets` phải nằm cạnh file.
@@ -34,5 +34,5 @@ Xem [hướng dẫn đóng góp](CONTRIBUTING.md) trước khi sửa số liệu
 
 ## Nguồn và phạm vi
 
-Dữ liệu tổng hợp; số liệu lấy từ kết quả notebook đã lưu, chưa tái chạy CSV trong phiên thiết kế. 29 hình gốc được trình bày nguyên vẹn. Bản đồ cell123 lỗi ghép màu quốc gia được thay bằng bảng số liệu/CI từ cell122. Các kịch bản giải pháp là mô phỏng theo giả định; chưa phải hiệu quả thực tế. Font trích từ mẫu do nhóm cung cấp; thông tin ảnh minh họa nằm trong `motion-assets.json` và `problem-visual.json`.
+Dữ liệu tổng hợp; số liệu lấy từ kết quả notebook đã lưu, chưa tái chạy CSV trong phiên thiết kế. 28 hình gốc được trình bày nguyên vẹn. Bản đồ cell123 lỗi ghép màu quốc gia được thay bằng bảng số liệu/CI từ cell122. Các kịch bản giải pháp là mô phỏng theo giả định; chưa phải hiệu quả thực tế. Font trích từ mẫu do nhóm cung cấp; thông tin ảnh minh họa nằm trong `motion-assets.json` và `problem-visual.json`.
 
