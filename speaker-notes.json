@@ -147,20 +147,6 @@
     "focus": true
   },
   {
-    "title": "Cơ cấu đơn khó có giải thích thứ hạng?",
-    "text": "Panel trái so tỷ lệ trễ ở từng phương thức, panel phải đối chiếu kỳ vọng dựa trên cơ cấu thời tiết × phương thức. Các đường nối và dấu chênh rất quan trọng nên dùng ảnh gốc. Không tuyên bố đã loại mọi biến gây nhiễu. Kiểm tra chỉ Delivered ở cell82 giữ thứ hạng trong bảng lưu.",
-    "source": "Nguồn: notebook cell 75–78 · Giữ heatmap và dumbbell kỳ vọng–thực tế.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
-    "title": "Chi phí của một đơn đúng hạn",
-    "text": "Giữ cả chi phí trên một đơn đúng hạn và đánh giá, thay vì chỉ lấy giá cước trung bình. Mẫu số số đơn đúng hạn khác mẫu số tất cả đơn. Mô phỏng chuyển hãng ở Câu3 dùng phạm vi khác Câu10; không trộn kết quả giữa hai mô phỏng.",
-    "source": "Nguồn: notebook cell 68, 79–83 · Đọc cùng điểm đánh giá của khách hàng.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
     "title": "Thực tế vượt cam kết ở mọi phương thức",
     "text": "Đọc vị trí cặp điểm và đường nối, không chỉ nhìn chiều dài lời hứa. Trễ được định nghĩa từ ngày thực tế lớn hơn ngày hứa. Khác biệt mô tả theo phương thức; cần xét cơ cấu và thời tiết trước khi quyết định vận hành.",
     "source": "Nguồn: notebook cell 85–87 · Giá trị ngày trong nhóm phương thức, đã làm tròn.",
@@ -171,34 +157,6 @@
     "title": "Trung bình che giấu phần đuôi trễ",
     "text": "Thanh chồng tách giao sớm và đúng ngày; phần đuôi trễ cao hơn trung bình gợi ý rủi ro trải nghiệm. Không cộng nhầm các nhóm trễ 1–2, 3+ ngày. Trường delay_days có dấu cần được giữ, khác trường trễ dương gốc.",
     "source": "Nguồn: notebook cell 88–89 · Tỷ trọng theo từng phương thức, số làm tròn.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
-    "title": "Tỷ lệ trễ và độ trễ khi đã trễ",
-    "text": "Tỷ lệ trễ và độ nặng của việc trễ bổ sung cho nhau. Không xem 3,07 ngày là thời gian giao tổng; đó là số ngày trễ trung bình trên các đơn Quốc tế đã trễ.",
-    "source": "Nguồn: notebook cell 90–91, output 0 · Hai biểu đồ gốc cùng phương thức.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
-    "title": "Thời tiết làm rủi ro theo phương thức khác nhau",
-    "text": "Heatmap giữ đủ số trong ô và thanh màu. Express gặp bão/tuyết có tỷ lệ trễ khoảng 81–86%, Quốc tế khoảng 99%. Đây là mối liên hệ quan sát. Điều chỉnh ngày hứa thay đổi cách đạt SLA, không tự rút ngắn thời gian giao.",
-    "source": "Nguồn: notebook cell 91, output 1 · Ngày hứa chưa thay đổi theo thời tiết trong mẫu.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
-    "title": "Trả thêm phí có mua được độ tin cậy?",
-    "text": "Giữ điểm phương thức được ghi nhãn trực tiếp. So sánh này là mô tả giữa nhóm dịch vụ với mục tiêu tốc độ khác nhau; chưa khẳng định trả thêm phí gây ra kết quả nào. Cần đọc cả ngày giao thực tế khi chọn phương thức.",
-    "source": "Nguồn: notebook cell 92–93 · Scatter phí trung bình và tỷ lệ trễ.",
-    "suggested_seconds": 30,
-    "focus": false
-  },
-  {
-    "title": "Ngày đệm SLA và đánh đổi cần thử nghiệm",
-    "text": "Giải thích ý nghĩa phân vị và vì sao các nhóm có số ngày đệm khác nhau. 43,7→88,0% là tỷ lệ đáp ứng lời hứa mới trên cùng số ngày giao, không phải tốc độ tăng. Đo thêm tỷ lệ chốt đơn, cảm nhận chờ đợi, đánh giá và trả hàng. Không tự suy ra đổi lời hứa sẽ tăng đánh giá theo quan hệ quan sát.",
-    "source": "Nguồn: notebook cell 94–96 · Bảng đầu ra P80 đã lưu.",
     "suggested_seconds": 30,
     "focus": false
   },

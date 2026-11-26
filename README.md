@@ -34,5 +34,5 @@ Xem [hướng dẫn đóng góp](CONTRIBUTING.md) trước khi sửa số liệu
 
 ## Nguồn và phạm vi
 
-Dữ liệu tổng hợp; số liệu lấy từ kết quả notebook đã lưu, chưa tái chạy CSV trong phiên thiết kế. 28 hình gốc được trình bày nguyên vẹn. Bản đồ cell123 lỗi ghép màu quốc gia được thay bằng bảng số liệu/CI từ cell122. Các kịch bản giải pháp là mô phỏng theo giả định; chưa phải hiệu quả thực tế. Font trích từ mẫu do nhóm cung cấp; thông tin ảnh minh họa nằm trong `motion-assets.json` và `problem-visual.json`.
+Dữ liệu tổng hợp; số liệu lấy từ kết quả notebook đã lưu, chưa tái chạy CSV trong phiên thiết kế. 23 hình gốc được trình bày nguyên vẹn. Bản đồ cell123 lỗi ghép màu quốc gia được thay bằng bảng số liệu/CI từ cell122. Các kịch bản giải pháp là mô phỏng theo giả định; chưa phải hiệu quả thực tế. Font trích từ mẫu do nhóm cung cấp; thông tin ảnh minh họa nằm trong `motion-assets.json` và `problem-visual.json`.
 
