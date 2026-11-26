@@ -1,0 +1,705 @@
+{
+  "version": "2026-11-26-light-full",
+  "slide_count": 44,
+  "focus_count": 22,
+  "focus_seconds": 645,
+  "full_suggested_seconds": 1305,
+  "backgrounds": [
+    "#FFFFFF",
+    "#F3F6FA"
+  ],
+  "fonts": [
+    "Playfair Display",
+    "JetBrains Mono"
+  ],
+  "data_source": "saved notebook outputs",
+  "csv_rerun": false,
+  "synthetic_data": true,
+  "original_figures_archived": 30,
+  "original_figures_presented": 29,
+  "original_images_unchanged": true,
+  "figure_inventory": [
+    {
+      "slide": 6,
+      "cell": 28,
+      "output": 0,
+      "asset": "assets/charts/cell-028-0.png",
+      "sha256": "f7a494a5ddf5e20016e7000bcd077c31c62ec79febc415cdaa724b1efe4ff239",
+      "original_unchanged": true
+    },
+    {
+      "slide": 8,
+      "cell": 35,
+      "output": 1,
+      "asset": "assets/charts/cell-035-1.png",
+      "sha256": "70a4b8a8e7e7364adf3c3ca4cf63b32d8592346b9a132ba5e5470c542dab76b5",
+      "original_unchanged": true
+    },
+    {
+      "slide": 10,
+      "cell": 41,
+      "output": 0,
+      "asset": "assets/charts/cell-041-0.png",
+      "sha256": "2035f0a4f70908360bb89ebd02b88f8f63091501df1e9847012c7f39eeb5732d",
+      "original_unchanged": true
+    },
+    {
+      "slide": 11,
+      "cell": 44,
+      "output": 0,
+      "asset": "assets/charts/cell-044-0.png",
+      "sha256": "61900e411eddffdef8236cea34686f035fb7d4f77c4e0bb0c4b912ffde68cfcb",
+      "original_unchanged": true
+    },
+    {
+      "slide": 12,
+      "cell": 46,
+      "output": 0,
+      "asset": "assets/charts/cell-046-0.png",
+      "sha256": "1eff6783b04979d8db5b013878fc18380ebde2e78147bb2a81315e5cd3ba3eb8",
+      "original_unchanged": true
+    },
+    {
+      "slide": 13,
+      "cell": 48,
+      "output": 1,
+      "asset": "assets/charts/cell-048-1.png",
+      "sha256": "7b7921c9e21c3e317cfd6b9a2902c4d633d790921fe8e82d5753b7b5124c8ee7",
+      "original_unchanged": true
+    },
+    {
+      "slide": 14,
+      "cell": 50,
+      "output": 0,
+      "asset": "assets/charts/cell-050-0.png",
+      "sha256": "c4a253407c346a8e6b9a94835e2c195bca7169eecd8d8bf87b4d22e2db63aea6",
+      "original_unchanged": true
+    },
+    {
+      "slide": 17,
+      "cell": 60,
+      "output": 0,
+      "asset": "assets/charts/cell-060-0.png",
+      "sha256": "52b91fb5bb3673bd9097d71c953f9d1b9f741067242330289050b7b20fff6511",
+      "original_unchanged": true
+    },
+    {
+      "slide": 18,
+      "cell": 64,
+      "output": 0,
+      "asset": "assets/charts/cell-064-0.png",
+      "sha256": "d83c63669853ca843bd73f3b19767332453f39b5e7d05d87c7e72cd6a6d233f3",
+      "original_unchanged": true
+    },
+    {
+      "slide": 19,
+      "cell": 66,
+      "output": 0,
+      "asset": "assets/charts/cell-066-0.png",
+      "sha256": "cce7860c2676cf69e09a5c5c7cc7e6b239c5c0a771eb40693cb4df7373c3b3ee",
+      "original_unchanged": true
+    },
+    {
+      "slide": 20,
+      "cell": 70,
+      "output": 0,
+      "asset": "assets/charts/cell-070-0.png",
+      "sha256": "4c18e9a47e14a1e8b859b7104c4f5a53135797c5043332dcfdb75585bd6c4b31",
+      "original_unchanged": true
+    },
+    {
+      "slide": 21,
+      "cell": 72,
+      "output": 0,
+      "asset": "assets/charts/cell-072-0.png",
+      "sha256": "4751f8b49cc90f7384839fc5ec2451722529a3b8083647ce3aa1456d95dfaeee",
+      "original_unchanged": true
+    },
+    {
+      "slide": 22,
+      "cell": 74,
+      "output": 0,
+      "asset": "assets/charts/cell-074-0.png",
+      "sha256": "2047eb838423d2b82680c40efdbf3275160d8e219836481908a621e0f221055a",
+      "original_unchanged": true
+    },
+    {
+      "slide": 23,
+      "cell": 78,
+      "output": 0,
+      "asset": "assets/charts/cell-078-0.png",
+      "sha256": "10b49ae4d484685487615371fd69ebdaf8e7c83a226970caaf84d101c6e96fc7",
+      "original_unchanged": true
+    },
+    {
+      "slide": 24,
+      "cell": 80,
+      "output": 0,
+      "asset": "assets/charts/cell-080-0.png",
+      "sha256": "f9d58ecb1bf9df11808b3d3476334f74a0923ba67a7a7ba4e5d3d0c3c24e9e95",
+      "original_unchanged": true
+    },
+    {
+      "slide": 25,
+      "cell": 87,
+      "output": 0,
+      "asset": "assets/charts/cell-087-0.png",
+      "sha256": "0c6b9490d3a5c3838e06110485d945fc16d0e69bd2a2c41cda5cfd853450284a",
+      "original_unchanged": true
+    },
+    {
+      "slide": 26,
+      "cell": 89,
+      "output": 1,
+      "asset": "assets/charts/cell-089-1.png",
+      "sha256": "b8f2dab7050d6c7a0c5102b7ae988ce455fab5ada3665ade5b62348ce214129c",
+      "original_unchanged": true
+    },
+    {
+      "slide": 27,
+      "cell": 91,
+      "output": 0,
+      "asset": "assets/charts/cell-091-0.png",
+      "sha256": "648b098c3f7d51beb3b8e374ac95c9cb2722953e37586509dffd0904b092719f",
+      "original_unchanged": true
+    },
+    {
+      "slide": 28,
+      "cell": 91,
+      "output": 1,
+      "asset": "assets/charts/cell-091-1.png",
+      "sha256": "28d1f66569897462210c14d237de1775b7fca1177f7567ed61db1c9e8a5a44e2",
+      "original_unchanged": true
+    },
+    {
+      "slide": 29,
+      "cell": 93,
+      "output": 0,
+      "asset": "assets/charts/cell-093-0.png",
+      "sha256": "590c5c1212b881bc12fd074cef3919914082ea57ca5c6ad8b59b4b35e6ebe3c1",
+      "original_unchanged": true
+    },
+    {
+      "slide": 31,
+      "cell": 100,
+      "output": 0,
+      "asset": "assets/charts/cell-100-0.png",
+      "sha256": "87390ee5adcdcfe3d27d39d66c1000ecbf19fe2181f84471c8e320ee526a11f9",
+      "original_unchanged": true
+    },
+    {
+      "slide": 32,
+      "cell": 104,
+      "output": 0,
+      "asset": "assets/charts/cell-104-0.png",
+      "sha256": "c470e3e54724787162a95121143f28da1d6ef4ee11e7a49932fe5b4996e7ea65",
+      "original_unchanged": true
+    },
+    {
+      "slide": 33,
+      "cell": 107,
+      "output": 1,
+      "asset": "assets/charts/cell-107-1.png",
+      "sha256": "cea47679c6d5a5afcf7b233a9707b080a92813439f7a46367802055e8696caf0",
+      "original_unchanged": true
+    },
+    {
+      "slide": 34,
+      "cell": 111,
+      "output": 0,
+      "asset": "assets/charts/cell-111-0.png",
+      "sha256": "21bc3183a2e0d80d617386c18fc13aac522c38e5f65502ed1c47edcf8d31035a",
+      "original_unchanged": true
+    },
+    {
+      "slide": 35,
+      "cell": 115,
+      "output": 0,
+      "asset": "assets/charts/cell-115-0.png",
+      "sha256": "75201d422bfe289deb621f76e958f06e4a0b68e6835346beeaaee9747c60b8e1",
+      "original_unchanged": true
+    },
+    {
+      "slide": 36,
+      "cell": 121,
+      "output": 0,
+      "asset": "assets/charts/cell-121-0.png",
+      "sha256": "0f0c82861e2e2bec3c3835477e2e10ece845c9fd9dce7c6b8a0eacf4a21dcc1f",
+      "original_unchanged": true
+    },
+    {
+      "slide": 38,
+      "cell": 125,
+      "output": 1,
+      "asset": "assets/charts/cell-125-1.png",
+      "sha256": "728e65bedd14299e166750efcadafbd2daf98969aeef7b2f55ffeca512ec83b9",
+      "original_unchanged": true
+    },
+    {
+      "slide": 39,
+      "cell": 130,
+      "output": 0,
+      "asset": "assets/charts/cell-130-0.png",
+      "sha256": "121642354f02098d673b40e792f16992b826c4ef9f9226c8779a5ce76de84be0",
+      "original_unchanged": true
+    },
+    {
+      "slide": 41,
+      "cell": 132,
+      "output": 0,
+      "asset": "assets/charts/cell-132-0.png",
+      "sha256": "75e2abcd7b926fc3914d466d463f49bb180f42c1b96a6502c2740e7a969f34fa",
+      "original_unchanged": true
+    }
+  ],
+  "excluded_figures": [
+    {
+      "cell": 123,
+      "file": "cell-123-0.png",
+      "reason": "Bản đồ màu ghép quốc gia chưa đúng; thay bằng bảng CI từ đầu ra cell122, giữ nguyên xếp hạng và CI."
+    }
+  ],
+  "count_up_metrics": 74,
+  "slides": [
+    {
+      "number": 1,
+      "title": "Phân tích giao vận thương mại điện tử 2026",
+      "chapter": "Mở đầu",
+      "question": null,
+      "focus": true,
+      "seconds": 15,
+      "stages": 0,
+      "class": "cover"
+    },
+    {
+      "number": 2,
+      "title": "Hiệu quả giao hàng và chi phí vận chuyển",
+      "chapter": "Mở đầu",
+      "question": null,
+      "focus": true,
+      "seconds": 25,
+      "stages": 4,
+      "class": "two-line tint problem-slide"
+    },
+    {
+      "number": 3,
+      "title": "Giới thiệu bộ dữ liệu",
+      "chapter": "Mở đầu",
+      "question": null,
+      "focus": true,
+      "seconds": 25,
+      "stages": 4,
+      "class": ""
+    },
+    {
+      "number": 4,
+      "title": "Hồ sơ dữ liệu trước xử lý",
+      "chapter": "Kiểm tra và làm sạch",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": "tint"
+    },
+    {
+      "number": 5,
+      "title": "Thiếu dữ liệu có cấu trúc",
+      "chapter": "Kiểm tra và làm sạch",
+      "question": null,
+      "focus": true,
+      "seconds": 40,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 6,
+      "title": "Kiểm toán 12 quy tắc nghiệp vụ",
+      "chapter": "Kiểm tra và làm sạch",
+      "question": null,
+      "focus": true,
+      "seconds": 35,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 7,
+      "title": "Mỗi bất thường có một quyết định",
+      "chapter": "Kiểm tra và làm sạch",
+      "question": null,
+      "focus": true,
+      "seconds": 35,
+      "stages": 1,
+      "class": "tint"
+    },
+    {
+      "number": 8,
+      "title": "Ngoại lai không đồng nghĩa dữ liệu sai",
+      "chapter": "LÀM SẠCH DỮ LIỆU",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 9,
+      "title": "Kiểm chứng sau xử lý và độ nhạy",
+      "chapter": "Kiểm tra và làm sạch",
+      "question": null,
+      "focus": true,
+      "seconds": 25,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 10,
+      "title": "Phân phối lệch: đọc cả trung vị",
+      "chapter": "EDA",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 11,
+      "title": "Tương quan Pearson và Spearman",
+      "chapter": "EDA",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 12,
+      "title": "Cơ cấu các nhóm đơn hàng",
+      "chapter": "EDA",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 13,
+      "title": "Liên kết phân loại với giao trễ",
+      "chapter": "EDA",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 14,
+      "title": "Các biến ngoài mười câu hỏi",
+      "chapter": "EDA",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 15,
+      "title": "Tạo biến một lần, dùng thống nhất",
+      "chapter": "EDA và đặc trưng",
+      "question": null,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": "tint"
+    },
+    {
+      "number": 16,
+      "title": "56,32% đơn giao trễ",
+      "chapter": "Câu 1–2",
+      "question": 1,
+      "focus": true,
+      "seconds": 35,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 17,
+      "title": "Hồ sơ KPI đầy đủ từ notebook",
+      "chapter": "CÂU 1",
+      "question": 1,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 18,
+      "title": "Xu hướng tháng và hiệu ứng lịch",
+      "chapter": "CÂU 2",
+      "question": 2,
+      "focus": true,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 19,
+      "title": "Chuẩn hóa theo ngày trước khi so tháng",
+      "chapter": "CÂU 2",
+      "question": 2,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 20,
+      "title": "Giá giữa các hãng khá gần nhau",
+      "chapter": "CÂU 3",
+      "question": 3,
+      "focus": true,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 21,
+      "title": "Cùng phương thức, giá còn khác nhau?",
+      "chapter": "CÂU 3",
+      "question": 3,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 22,
+      "title": "Chênh 18,4 điểm phần trăm giữa hãng",
+      "chapter": "CÂU 3",
+      "question": 3,
+      "focus": true,
+      "seconds": 35,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 23,
+      "title": "Cơ cấu đơn khó có giải thích thứ hạng?",
+      "chapter": "CÂU 3",
+      "question": 3,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 24,
+      "title": "Chi phí của một đơn đúng hạn",
+      "chapter": "CÂU 3",
+      "question": 3,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 25,
+      "title": "Thực tế vượt cam kết ở mọi phương thức",
+      "chapter": "CÂU 4",
+      "question": 4,
+      "focus": true,
+      "seconds": 35,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 26,
+      "title": "Trung bình che giấu phần đuôi trễ",
+      "chapter": "CÂU 4",
+      "question": 4,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 27,
+      "title": "Tỷ lệ trễ và độ trễ khi đã trễ",
+      "chapter": "CÂU 4",
+      "question": 4,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 28,
+      "title": "Thời tiết làm rủi ro theo phương thức khác nhau",
+      "chapter": "CÂU 4",
+      "question": 4,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 29,
+      "title": "Trả thêm phí có mua được độ tin cậy?",
+      "chapter": "CÂU 4",
+      "question": 4,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 30,
+      "title": "Ngày đệm SLA và đánh đổi cần thử nghiệm",
+      "chapter": "Câu 4",
+      "question": 4,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 31,
+      "title": "Chênh lệch giữa các kho tương đối nhỏ",
+      "chapter": "CÂU 5",
+      "question": 5,
+      "focus": true,
+      "seconds": 25,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 32,
+      "title": "Thời tiết và trải nghiệm giao hàng",
+      "chapter": "CÂU 6",
+      "question": 6,
+      "focus": true,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 33,
+      "title": "Phân tầng đánh giá theo đúng hạn và trễ",
+      "chapter": "CÂU 6",
+      "question": 6,
+      "focus": true,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 34,
+      "title": "Khoảng cách liên hệ mạnh với phí",
+      "chapter": "CÂU 7",
+      "question": 7,
+      "focus": true,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 35,
+      "title": "Trả hàng và cơ cấu lý do",
+      "chapter": "CÂU 8",
+      "question": 8,
+      "focus": true,
+      "seconds": 25,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 36,
+      "title": "Địa bàn rủi ro: Nam Á và Brazil",
+      "chapter": "CÂU 9",
+      "question": 9,
+      "focus": true,
+      "seconds": 25,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 37,
+      "title": "Xếp hạng thành phố có độ bất định",
+      "chapter": "Câu 9",
+      "question": 9,
+      "focus": false,
+      "seconds": 30,
+      "stages": 1,
+      "class": ""
+    },
+    {
+      "number": 38,
+      "title": "Địa lý trong cùng phương thức",
+      "chapter": "CÂU 9",
+      "question": 9,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 39,
+      "title": "Dashboard chẩn đoán và mô phỏng",
+      "chapter": "CÂU 10",
+      "question": 10,
+      "focus": true,
+      "seconds": 35,
+      "stages": 2,
+      "class": "original-dashboard"
+    },
+    {
+      "number": 40,
+      "title": "Ba giải pháp và điều kiện kiểm chứng",
+      "chapter": "Câu 10",
+      "question": 10,
+      "focus": true,
+      "seconds": 40,
+      "stages": 3,
+      "class": ""
+    },
+    {
+      "number": 41,
+      "title": "Độ nhạy của các giả định",
+      "chapter": "CÂU 10",
+      "question": 10,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": ""
+    },
+    {
+      "number": 42,
+      "title": "Từ mô phỏng đến thử nghiệm vận hành",
+      "chapter": "Câu 10",
+      "question": 10,
+      "focus": false,
+      "seconds": 30,
+      "stages": 2,
+      "class": "tint"
+    },
+    {
+      "number": 43,
+      "title": "Kết luận và phạm vi áp dụng",
+      "chapter": "Kết luận và nguồn",
+      "question": null,
+      "focus": true,
+      "seconds": 30,
+      "stages": 1,
+      "class": "tint"
+    },
+    {
+      "number": 44,
+      "title": "Nguồn dữ liệu và tài liệu tham khảo",
+      "chapter": "Kết luận và nguồn",
+      "question": null,
+      "focus": true,
+      "seconds": 10,
+      "stages": 0,
+      "class": ""
+    }
+  ]
+}

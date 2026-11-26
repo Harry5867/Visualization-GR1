@@ -1,0 +1,310 @@
+[
+  {
+    "title": "Phân tích giao vận thương mại điện tử 2026",
+    "text": "Giới thiệu chủ đề và Dataset 1. Phần trình bày đi từ kiểm tra dữ liệu đến phân tích hiệu quả giao vận và các giải pháp cần thử nghiệm. Ảnh kho và lớp băng chuyền trống là minh họa tạo bằng ImageGen, không là bằng chứng dữ liệu. Font trích từ mẫu người dùng cung cấp.",
+    "source": "Nguồn: analysis_and_dashboard.ipynb · Kết quả đã lưu; dữ liệu tổng hợp.",
+    "suggested_seconds": 15,
+    "focus": true
+  },
+  {
+    "title": "Hiệu quả giao hàng và chi phí vận chuyển",
+    "text": "Đặt bài toán từ góc nhìn vận hành. Ba câu hỏi nối toàn bộ mười yêu cầu của giảng viên. Chưa đi vào KPI trước khi giới thiệu dữ liệu. Minh họa hành trình đơn hàng do ImageGen tạo, chỉ để giải thích bối cảnh.",
+    "source": "Căn cứ: đề bài Dataset 1 · Bao phủ Câu 1–10.",
+    "suggested_seconds": 25,
+    "focus": true
+  },
+  {
+    "title": "Giới thiệu bộ dữ liệu",
+    "text": "Giới thiệu đơn vị quan sát, năm và mạng lưới. Các trường thô có 30 cột; việc chuẩn hóa và tạo thêm cột được trình bày ở chương dữ liệu. Không khái quát trực tiếp thành kết quả của một doanh nghiệp thật.",
+    "source": "Nguồn: Kaggle · notebook cell 10, 14, 16, 19.",
+    "suggested_seconds": 25,
+    "focus": true
+  },
+  {
+    "title": "Hồ sơ dữ liệu trước xử lý",
+    "text": "Bắt đầu từ bản thô 50.000×30, xem trước dữ liệu và phân nhóm biến. Không chỉ chạy biểu đồ ngay. Phân biệt cột nhận diện, biến giải thích và kết quả. Các tên rút gọn được chuẩn hóa ở bước sau; quy trình không làm mất dòng.",
+    "source": "Nguồn: notebook cell 9–23 · Bản thô, trước tạo biến.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Thiếu dữ liệu có cấu trúc",
+    "text": "29/30 cột đủ 100%; return_reason thiếu 41.375 dòng. R4 xác nhận các ô này thuộc đơn không trả. Giữ NaN ở cột gốc và thêm return_reason_clean dùng cho nhãn. Không có dòng trùng hoàn toàn hay order_id trùng trong kết quả đã lưu. Đây là một quyết định nghiệp vụ, không chỉ thao tác fillna.",
+    "source": "Nguồn: notebook cell 16, 19, 25 (R4), 32–33 · N=50.000.",
+    "suggested_seconds": 40,
+    "focus": true
+  },
+  {
+    "title": "Kiểm toán 12 quy tắc nghiệp vụ",
+    "text": "Dùng dashboard gốc để giữ nhãn trên từng quy tắc, mẫu số riêng và histogram độ lệch SLA có số âm. R1–R5 không có vi phạm. R6–R10 là dấu hiệu nghiệp vụ, R11–R12 là đặc điểm chặn trần hoặc kinh tế đơn vị. Mở bảng 12 quy tắc nếu cần trình bày chi tiết. Không xem mọi dấu hiệu là lỗi phải xóa.",
+    "source": "Nguồn: notebook cell 25–28 · Hình gốc, giữ đường tham chiếu và chú giải.",
+    "suggested_seconds": 35,
+    "focus": true
+  },
+  {
+    "title": "Mỗi bất thường có một quyết định",
+    "text": "Trình bày từng hàng theo cấu trúc phát hiện–hành động–lý do–ảnh hưởng. Không sửa Same Day chỉ vì khác kỳ vọng. Không đồng nhất trạng thái Delayed với cờ trễ tính theo ngày. Lưu ý quy tắc là giả định của nhóm, không phải chuẩn nghiệp vụ phổ quát.",
+    "source": "Nguồn: notebook cell 25, 31–33, 35–38.",
+    "suggested_seconds": 35,
+    "focus": true
+  },
+  {
+    "title": "Ngoại lai không đồng nghĩa dữ liệu sai",
+    "text": "Quy tắc IQR 1,5 lần dùng để phát hiện, không tự động loại mẫu. Đuôi phải dài ở cân nặng và giá trị đơn là nhóm cần hiểu vì liên quan chi phí. 6 biến đều được báo cáo. Phí chạm 500 USD là hiện tượng chặn trần, không là lý do để xóa.",
+    "source": "Nguồn: notebook cell 35–36 · Hộp và ngoại lai giữ nguyên hình gốc.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Kiểm chứng sau xử lý và độ nhạy",
+    "text": "Kết quả lưu: trước/sau 50.000 dòng, loại 0. Bộ validate_orders tự viết kiểm tra khóa, miền số và ngày, không gọi Pandera. Do đó đổi tên nhãn “Pandera gate” trên phần trình bày thành kiểm tra schema/quy tắc. Phân tích độ nhạy loại In Transit/Failed cho 54,92% so với 56,32%; không đồng nhất bộ lọc này với chỉ giữ trạng thái Delivered. Thứ hạng thời tiết không đổi. Cần ghi cả giá trị thay đổi và kết luận còn giữ.",
+    "source": "Nguồn: notebook cell 7, 31, 33, 38 · Chưa tái chạy CSV trong phiên thiết kế.",
+    "suggested_seconds": 25,
+    "focus": true
+  },
+  {
+    "title": "Phân phối lệch: đọc cả trung vị",
+    "text": "Cân nặng và giá trị đơn dùng trục log, thể hiện dồn ở sàn 0,10 kg và 10 USD. Tách mô tả hình dạng khỏi quyết định xử lý. Báo cáo trung vị bên cạnh trung bình, không xem trung bình là trường hợp điển hình cho mọi đơn.",
+    "source": "Nguồn: notebook cell 40–42 · 6 biến số học.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Tương quan Pearson và Spearman",
+    "text": "Giải thích cách đọc hai nửa ma trận và hai kiểu hệ số. Không so một con số đơn lẻ ngoài đơn vị và phân phối. Liên hệ khoảng cách/phí là nền tảng Câu 7, không là bằng chứng nhân quả.",
+    "source": "Nguồn: notebook cell 43–44, 110 · Tam giác dưới: Pearson; trên: Spearman.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Cơ cấu các nhóm đơn hàng",
+    "text": "Giải thích cân bằng mẫu giữa 8 hãng và sự khác nhau về quy mô từng nhóm. Tránh chỉ xem số lượng mà quên mẫu số. Các biến phân loại khác là bối cảnh để phân tầng ở các câu trọng tâm.",
+    "source": "Nguồn: notebook cell 45–46 · N=50.000.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Liên kết phân loại với giao trễ",
+    "text": "Ma trận bên trái mô tả liên kết giữa các biến; xếp hạng bên phải liên kết từng biến với giao trễ. Không gọi đó là đóng góp nhân quả. Độ ưu tiên liên quan giờ xử lý kho nên cần đọc cùng nghiệp vụ.",
+    "source": "Nguồn: notebook cell 47–48 · Ma trận, xếp hạng và ngưỡng kiểm định giữ nguyên.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Các biến ngoài mười câu hỏi",
+    "text": "Giữ cả các biến chưa được câu hỏi bắt buộc khai thác. Kết quả cho số lần giao p≈0,035 chưa đạt ngưỡng Bonferroni của phân tích. Hai nhóm còn lại chưa cho tín hiệu rõ trong mẫu; không kết luận chúng luôn không có tác động.",
+    "source": "Nguồn: notebook cell 49–51 · delivery_attempts, payment_method, customer_segment.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Tạo biến một lần, dùng thống nhất",
+    "text": "Phân biệt 30 cột thô, 2 cột xử lý trả hàng tạo ở cell33, và 16 đặc trưng mới. Kết quả cuối là 50.000×48. Sáu biến SLA, sáu biến kinh tế đơn vị, hai biến thời gian/kho và hai biến thời tiết/xử lý kho. Việc định nghĩa chung tránh mỗi câu tự tính giao trễ theo một cách.",
+    "source": "Nguồn: notebook cell 33, 53–55 · Các trường hiển thị là ví dụ tiêu biểu.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "56,32% đơn giao trễ",
+    "text": "Bốn KPI đầu trả lời trực tiếp Câu 1; hàng dưới giữ thêm tỷ lệ trễ, trả hàng, đánh giá và phí lớn hơn giá trị. Đi kèm trung vị và P90 để tránh chỉ đọc trung bình. Hiệu ứng đếm chỉ là trình bày; các giá trị cuối khớp đầu ra đã lưu. Tỷ lệ phí/giá trị 67,74% không tự suy ra biên lợi nhuận.",
+    "source": "Nguồn: notebook cell 59–61 · Tiền tệ làm tròn; ảnh dashboard gốc ở trang kế tiếp.",
+    "suggested_seconds": 35,
+    "focus": true
+  },
+  {
+    "title": "Hồ sơ KPI đầy đủ từ notebook",
+    "text": "Trang tham chiếu đầy đủ cho người phụ trách Câu 1. Đối chiếu bản KPI trực quan trước đó với hình gốc, bao gồm các chi tiết nhỏ ở chân thẻ. Cùng một bộ số liệu, không là kết quả phân tích mới.",
+    "source": "Nguồn: notebook cell 60 · 8 thẻ KPI gốc, không vẽ lại.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Xu hướng tháng và hiệu ứng lịch",
+    "text": "Đọc hai panel và đơn vị tương ứng. Trục trên không bắt đầu từ 0 để làm rõ dao động, trục tiền bên dưới từ 0. Tháng 2 có ít ngày; đường kỳ vọng theo số ngày và chú thích giúp tránh suy diễn mùa vụ. Dữ liệu chỉ có một năm nên chưa kết luận quy luật mùa vụ dài hạn.",
+    "source": "Nguồn: notebook cell 63–65 · Hình gốc gồm đơn hàng, giá trị và phí theo tháng.",
+    "suggested_seconds": 30,
+    "focus": true
+  },
+  {
+    "title": "Chuẩn hóa theo ngày trước khi so tháng",
+    "text": "Trục phụ số ngày được giữ nguyên. So tháng 2 với các tháng đủ ngày trên đơn/ngày. Kết quả kiểm định theo kỳ vọng lịch p≈0,83 chưa cho bằng chứng mùa vụ rõ trong mẫu một năm; không khẳng định sẽ không có mùa vụ ở dữ liệu doanh nghiệp thật.",
+    "source": "Nguồn: notebook cell 65–66 · Panel trái có trục phụ; panel phải là đơn/ngày.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Giá giữa các hãng khá gần nhau",
+    "text": "Số đơn nằm khoảng 6.072–6.435/hãng. Chênh giá cao nhất–thấp nhất 4,22 USD, khoảng 3,6%. Bảng chính trả lời đúng yêu cầu so số đơn và phí theo hãng. Giá gần nhau chưa đủ để coi các dịch vụ tương đương.",
+    "source": "Nguồn: notebook cell 68–70 · Giữ thang thanh từ 0 và nhãn số trên hình.",
+    "suggested_seconds": 30,
+    "focus": true
+  },
+  {
+    "title": "Cùng phương thức, giá còn khác nhau?",
+    "text": "Heatmap giúp đọc theo từng cột phương thức. Phương thức gắn với mức giá khác nhau; mức trung bình chung có thể che cơ cấu. Mô tả giá trong mẫu, không coi chênh lệch nhỏ là bằng chứng giá bằng nhau trong mọi điều kiện.",
+    "source": "Nguồn: notebook cell 71–72 · Phí trung bình USD/đơn theo hãng × phương thức.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Chênh 18,4 điểm phần trăm giữa hãng",
+    "text": "Hình scatter thể hiện hai chiều phí trung bình và tỷ lệ trễ, giữ các tên hãng gắn với điểm. Các số lớn bên phải bổ sung giá trị chính xác từ bảng 68. Thử chuyển một phần đơn và kiểm tra năng lực nhận tải; chưa suy luận nhân quả từ xếp hạng.",
+    "source": "Nguồn: notebook cell 68, 73–74 · Trục giá và trục tỷ lệ trễ giữ theo hình gốc.",
+    "suggested_seconds": 35,
+    "focus": true
+  },
+  {
+    "title": "Cơ cấu đơn khó có giải thích thứ hạng?",
+    "text": "Panel trái so tỷ lệ trễ ở từng phương thức, panel phải đối chiếu kỳ vọng dựa trên cơ cấu thời tiết × phương thức. Các đường nối và dấu chênh rất quan trọng nên dùng ảnh gốc. Không tuyên bố đã loại mọi biến gây nhiễu. Kiểm tra chỉ Delivered ở cell82 giữ thứ hạng trong bảng lưu.",
+    "source": "Nguồn: notebook cell 75–78 · Giữ heatmap và dumbbell kỳ vọng–thực tế.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Chi phí của một đơn đúng hạn",
+    "text": "Giữ cả chi phí trên một đơn đúng hạn và đánh giá, thay vì chỉ lấy giá cước trung bình. Mẫu số số đơn đúng hạn khác mẫu số tất cả đơn. Mô phỏng chuyển hãng ở Câu3 dùng phạm vi khác Câu10; không trộn kết quả giữa hai mô phỏng.",
+    "source": "Nguồn: notebook cell 68, 79–83 · Đọc cùng điểm đánh giá của khách hàng.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Thực tế vượt cam kết ở mọi phương thức",
+    "text": "Đọc vị trí cặp điểm và đường nối, không chỉ nhìn chiều dài lời hứa. Trễ được định nghĩa từ ngày thực tế lớn hơn ngày hứa. Khác biệt mô tả theo phương thức; cần xét cơ cấu và thời tiết trước khi quyết định vận hành.",
+    "source": "Nguồn: notebook cell 85–87 · Giá trị ngày trong nhóm phương thức, đã làm tròn.",
+    "suggested_seconds": 35,
+    "focus": true
+  },
+  {
+    "title": "Trung bình che giấu phần đuôi trễ",
+    "text": "Thanh chồng tách giao sớm và đúng ngày; phần đuôi trễ cao hơn trung bình gợi ý rủi ro trải nghiệm. Không cộng nhầm các nhóm trễ 1–2, 3+ ngày. Trường delay_days có dấu cần được giữ, khác trường trễ dương gốc.",
+    "source": "Nguồn: notebook cell 88–89 · Tỷ trọng theo từng phương thức, số làm tròn.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Tỷ lệ trễ và độ trễ khi đã trễ",
+    "text": "Tỷ lệ trễ và độ nặng của việc trễ bổ sung cho nhau. Không xem 3,07 ngày là thời gian giao tổng; đó là số ngày trễ trung bình trên các đơn Quốc tế đã trễ.",
+    "source": "Nguồn: notebook cell 90–91, output 0 · Hai biểu đồ gốc cùng phương thức.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Thời tiết làm rủi ro theo phương thức khác nhau",
+    "text": "Heatmap giữ đủ số trong ô và thanh màu. Express gặp bão/tuyết có tỷ lệ trễ khoảng 81–86%, Quốc tế khoảng 99%. Đây là mối liên hệ quan sát. Điều chỉnh ngày hứa thay đổi cách đạt SLA, không tự rút ngắn thời gian giao.",
+    "source": "Nguồn: notebook cell 91, output 1 · Ngày hứa chưa thay đổi theo thời tiết trong mẫu.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Trả thêm phí có mua được độ tin cậy?",
+    "text": "Giữ điểm phương thức được ghi nhãn trực tiếp. So sánh này là mô tả giữa nhóm dịch vụ với mục tiêu tốc độ khác nhau; chưa khẳng định trả thêm phí gây ra kết quả nào. Cần đọc cả ngày giao thực tế khi chọn phương thức.",
+    "source": "Nguồn: notebook cell 92–93 · Scatter phí trung bình và tỷ lệ trễ.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Ngày đệm SLA và đánh đổi cần thử nghiệm",
+    "text": "Giải thích ý nghĩa phân vị và vì sao các nhóm có số ngày đệm khác nhau. 43,7→88,0% là tỷ lệ đáp ứng lời hứa mới trên cùng số ngày giao, không phải tốc độ tăng. Đo thêm tỷ lệ chốt đơn, cảm nhận chờ đợi, đánh giá và trả hàng. Không tự suy ra đổi lời hứa sẽ tăng đánh giá theo quan hệ quan sát.",
+    "source": "Nguồn: notebook cell 94–96 · Bảng đầu ra P80 đã lưu.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Chênh lệch giữa các kho tương đối nhỏ",
+    "text": "Giữ khoảng tin cậy và mẫu số từng kho, không chỉ các thanh gần bằng nhau. Nhận định “kho không phải nút thắt” trong hình gốc được đọc trong phạm vi mẫu này: chưa có bằng chứng rõ về khác biệt tổng thể, không chứng minh kho hoàn toàn không tác động.",
+    "source": "Nguồn: notebook cell 99–101 · Giữ CI, số đơn và đường TB mạng trên hình.",
+    "suggested_seconds": 25,
+    "focus": true
+  },
+  {
+    "title": "Thời tiết và trải nghiệm giao hàng",
+    "text": "Panel trái là phân phối số ngày (trung vị, hộp, râu và điểm TB), panel phải là phân phối sao chứ không chỉ điểm TB. Tỷ lệ trễ của bão 91%, tuyết 93,51%. Kiểm định n lớn không thay thế việc đọc độ lớn chênh lệch.",
+    "source": "Nguồn: notebook cell 103–105 · Quan hệ quan sát, không suy luận nhân quả.",
+    "suggested_seconds": 30,
+    "focus": true
+  },
+  {
+    "title": "Phân tầng đánh giá theo đúng hạn và trễ",
+    "text": "Giữ nguyên các điểm và khoảng tin cậy trên hình. Cụm từ “chỉ thông qua giao trễ” trên tiêu đề hình gốc là diễn giải mạnh hơn bằng chứng phân tầng; không coi là cơ chế đã được chứng minh. Trong phần nói cần dùng “liên hệ giảm khi phân tầng”, và đề xuất thử nghiệm thay vì hứa chắc tăng điểm.",
+    "source": "Nguồn: notebook cell 59, 106–108 · Hình gốc có diễn giải cần đọc cùng giới hạn này.",
+    "suggested_seconds": 30,
+    "focus": true
+  },
+  {
+    "title": "Khoảng cách liên hệ mạnh với phí",
+    "text": "Hình được giữ từ kết quả notebook để không bịa điểm scatter khi không có CSV. Màu biểu diễn cân nặng, từng panel là một phương thức; hình cuối giữ R² và giá trị tăng theo mô hình. Có 658 đơn chạm trần phí 500 USD. Mẫu hồi quy 50.000 khác 2.500 điểm scatter minh họa.",
+    "source": "Nguồn: notebook cell 110–112 · Hình gốc gồm 5 scatter và phân rã R²; 2.500 điểm minh họa.",
+    "suggested_seconds": 30,
+    "focus": true
+  },
+  {
+    "title": "Trả hàng và cơ cấu lý do",
+    "text": "Mẫu số panel trái là tất cả đơn của nhóm sản phẩm; panel phải là 8.625 đơn trả. Khác biệt nhóm hàng tương đối nhỏ. Lý do trả có mâu thuẫn R10 nên chỉ dùng để mô tả cơ cấu; không gán từng lý do cho giao trễ như quan hệ nhân quả.",
+    "source": "Nguồn: notebook cell 114–116 · Giữ CI, đường TB, treemap và chú thích trễ trong từng lý do.",
+    "suggested_seconds": 25,
+    "focus": true
+  },
+  {
+    "title": "Địa bàn rủi ro: Nam Á và Brazil",
+    "text": "Hình gốc hiển thị cả thành phố và quốc gia, mẫu số và thang so sánh. Không bỏ con số khoảng cách bên cạnh quốc gia. Các nhóm có mức trễ cao vẫn cần kiểm tra cơ cấu phương thức, khoảng cách và năng lực tuyến trước khi kết luận.",
+    "source": "Nguồn: notebook cell 119–122 · Thành phố n≥200; giữ khoảng cách TB cạnh quốc gia.",
+    "suggested_seconds": 25,
+    "focus": true
+  },
+  {
+    "title": "Xếp hạng thành phố có độ bất định",
+    "text": "Phần CI từng bị chuyển vào phụ lục, nay nằm ngay sau xếp hạng. So Pune, Brasilia, Salvador và các CI chồng lấn. Bản đồ gốc cell123 chưa có màu quốc gia đúng do ghép dữ liệu, nên không đưa phần bản đồ vào diễn giải; dùng bảng số và CI đã lưu, không tạo lại bản đồ từ dữ liệu thiếu.",
+    "source": "Nguồn: notebook cell 122–123 · CI Wilson; bảng giữ số liệu gốc, chưa dùng bản đồ lỗi ghép tên.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Địa lý trong cùng phương thức",
+    "text": "Bốn lớp thông tin của hình gốc đều quan trọng. Cơ cấu Quốc tế khác nhau giữa quốc gia nhưng chưa giải thích hết khác biệt. Không coi tên quốc gia là nguyên nhân hay coi phân tầng một biến là đã loại mọi nhiễu.",
+    "source": "Nguồn: notebook cell 124–126 · Giữ điểm nội địa/khu vực, Quốc tế, dấu chung và tỷ trọng Quốc tế.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Dashboard chẩn đoán và mô phỏng",
+    "text": "Giữ nguyên dashboard sáu panel, trục, baseline, mũi tên và số tiền. Các nhãn “tiết kiệm” trên ảnh gốc cần đọc là lợi ích mô phỏng. S2 đổi ngày hứa, không làm giao nhanh hơn. S3 thu hồi phí từ khách, không tự giảm giá cước. Lợi ích trả hàng/đánh giá ở S1/S2 và cộng gộp tài chính còn là giả định cần kiểm chứng.",
+    "source": "Nguồn: notebook cell 129–130 · Giữ toàn bộ 6 panel; lợi ích tài chính chưa trừ mọi chi phí triển khai.",
+    "suggested_seconds": 35,
+    "focus": true
+  },
+  {
+    "title": "Ba giải pháp và điều kiện kiểm chứng",
+    "text": "Giảm trễ kết hợp được tính trong từng tầng để tránh cộng trùng đơn. Hai hãng tốt nhận thêm khoảng 75% tải nếu chuyển đủ 50% đơn hãng yếu. Lợi ích S3 là thu hồi phí, không là giảm tổng cước; dùng “phần phí vượt giá trị” thay “lỗ” khi chưa có đầy đủ biên lợi nhuận. Các khoản tiền S1/S2 giả định trả hàng ít hơn theo quan hệ quan sát, chưa là tác động can thiệp.",
+    "source": "Nguồn: notebook cell 129–133 · S1=50%, S2=+2 ngày, S3=30%.",
+    "suggested_seconds": 40,
+    "focus": true
+  },
+  {
+    "title": "Độ nhạy của các giả định",
+    "text": "Tỷ lệ trễ sau kịch bản trong phạm vi giả định đã xét khoảng 41,83–49,17%. Tài chính từ 395.036 đến 1.514.489 USD khi đổi tỷ lệ thu hồi S3. Không gọi khoảng này là bất định thống kê hoặc cam kết hiệu quả; chưa xét mọi tương tác và chi phí.",
+    "source": "Nguồn: notebook cell 129, 131–133 · Giữ hai tornado và mọi mức giả định.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Từ mô phỏng đến thử nghiệm vận hành",
+    "text": "Đây là kế hoạch đề xuất để biến phân tích quan sát thành quyết định có kiểm chứng. Chốt trước chỉ số, khung thời gian và điều kiện dừng khi tổ chức thử nghiệm; slide không đặt số tuần hoặc tỷ lệ thành công giả. Tách từng biện pháp trước khi đo phối hợp.",
+    "source": "Tổng hợp Câu 3, 4, 6, 10 · Phân biệt thay đổi cam kết với thay đổi tốc độ.",
+    "suggested_seconds": 30,
+    "focus": false
+  },
+  {
+    "title": "Kết luận và phạm vi áp dụng",
+    "text": "Nhắc ba lớp lập luận: dữ liệu đủ tin cậy trong phạm vi nào, hiện trạng gợi ý ưu tiên gì, và giải pháp cần chứng minh ra sao. Không chuyển quan hệ thống kê thành khẳng định nguyên nhân. Kết quả mô phỏng dùng để thiết kế thử nghiệm, chưa là tiền đã tiết kiệm.",
+    "source": "Tổng hợp kiểm tra dữ liệu và Câu 1–10.",
+    "suggested_seconds": 30,
+    "focus": true
+  },
+  {
+    "title": "Nguồn dữ liệu và tài liệu tham khảo",
+    "text": "Bản đầy đủ có toàn bộ slide chính và mở rộng theo câu hỏi; luồng 10–12 phút chọn 22 slide từ cùng nguồn. Dùng O để mở mục lục và chọn luồng, N để mở ghi chú, A hiện đủ, R xem lại. Tất cả tài nguyên chạy offline. Bản đồ cell123 không đưa vào diễn giải do lỗi ghép dữ liệu địa lý; CI được giữ bằng bảng số gốc.",
+    "source": "Dữ liệu tổng hợp · Chưa tái chạy CSV trong phiên thiết kế · Nguồn hình và prompt minh họa có trong gói mã nguồn.",
+    "suggested_seconds": 10,
+    "focus": true
+  }
+]

@@ -1,0 +1,1622 @@
+{
+  "source": "analysis_and_dashboard.ipynb — kết quả đã lưu; chưa chạy lại CSV",
+  "q1": {
+    "total_orders": 50000.0,
+    "total_order_value": 8895855.33,
+    "total_shipping_cost": 6025776.91,
+    "avg_delivery_days": 8.35,
+    "median_delivery_days": 8.0,
+    "p90_delivery_days": 15.0,
+    "late_rate_pct": 56.32,
+    "return_rate_pct": 17.25,
+    "avg_rating": 3.37,
+    "avg_rating_on_time": 4.21,
+    "avg_rating_late": 2.73,
+    "shipping_to_value_pct": 67.74,
+    "ship_gt_order_pct": 51.68
+  },
+  "carrier": [
+    {
+      "carrier": "SwiftShip",
+      "so_don": 6233.0,
+      "phi_TB": 120.19,
+      "km_TB": 2491.38,
+      "kg_TB": 2.29,
+      "tre_pct": 47.34,
+      "lech_TB": 0.78,
+      "rating": 3.5,
+      "intl_pct": 31.81,
+      "bao_tuyet_pct": 19.65,
+      "gio_kho": 14.36,
+      "phi_1000km": 48.24,
+      "phi_moi_don_dung_han": 228.25
+    },
+    {
+      "carrier": "SpeedyCargo",
+      "so_don": 6257.0,
+      "phi_TB": 122.89,
+      "km_TB": 2531.67,
+      "kg_TB": 2.31,
+      "tre_pct": 51.53,
+      "lech_TB": 0.95,
+      "rating": 3.45,
+      "intl_pct": 32.44,
+      "bao_tuyet_pct": 20.3,
+      "gio_kho": 14.33,
+      "phi_1000km": 48.54,
+      "phi_moi_don_dung_han": 253.53
+    },
+    {
+      "carrier": "ParcelPro",
+      "so_don": 6374.0,
+      "phi_TB": 118.84,
+      "km_TB": 2475.04,
+      "kg_TB": 2.27,
+      "tre_pct": 52.06,
+      "lech_TB": 0.99,
+      "rating": 3.43,
+      "intl_pct": 30.95,
+      "bao_tuyet_pct": 19.67,
+      "gio_kho": 14.39,
+      "phi_1000km": 48.02,
+      "phi_moi_don_dung_han": 247.87
+    },
+    {
+      "carrier": "EagleCourier",
+      "so_don": 6213.0,
+      "phi_TB": 119.6,
+      "km_TB": 2490.75,
+      "kg_TB": 2.25,
+      "tre_pct": 54.87,
+      "lech_TB": 1.07,
+      "rating": 3.39,
+      "intl_pct": 31.18,
+      "bao_tuyet_pct": 19.64,
+      "gio_kho": 14.75,
+      "phi_1000km": 48.02,
+      "phi_moi_don_dung_han": 265.01
+    },
+    {
+      "carrier": "FastTrack Logistics",
+      "so_don": 6072.0,
+      "phi_TB": 121.63,
+      "km_TB": 2494.96,
+      "kg_TB": 2.3,
+      "tre_pct": 56.57,
+      "lech_TB": 1.12,
+      "rating": 3.37,
+      "intl_pct": 31.26,
+      "bao_tuyet_pct": 20.01,
+      "gio_kho": 14.33,
+      "phi_1000km": 48.75,
+      "phi_moi_don_dung_han": 280.06
+    },
+    {
+      "carrier": "BlueRoute",
+      "so_don": 6435.0,
+      "phi_TB": 121.38,
+      "km_TB": 2506.84,
+      "kg_TB": 2.22,
+      "tre_pct": 61.03,
+      "lech_TB": 1.34,
+      "rating": 3.3,
+      "intl_pct": 32.09,
+      "bao_tuyet_pct": 19.89,
+      "gio_kho": 14.37,
+      "phi_1000km": 48.42,
+      "phi_moi_don_dung_han": 311.44
+    },
+    {
+      "carrier": "PrimeDelivery",
+      "so_don": 6185.0,
+      "phi_TB": 120.94,
+      "km_TB": 2504.6,
+      "kg_TB": 2.26,
+      "tre_pct": 61.46,
+      "lech_TB": 1.38,
+      "rating": 3.29,
+      "intl_pct": 32.03,
+      "bao_tuyet_pct": 19.97,
+      "gio_kho": 14.12,
+      "phi_1000km": 48.29,
+      "phi_moi_don_dung_han": 313.77
+    },
+    {
+      "carrier": "GlobalExpress",
+      "so_don": 6231.0,
+      "phi_TB": 118.67,
+      "km_TB": 2479.01,
+      "kg_TB": 2.15,
+      "tre_pct": 65.75,
+      "lech_TB": 1.55,
+      "rating": 3.23,
+      "intl_pct": 31.65,
+      "bao_tuyet_pct": 19.34,
+      "gio_kho": 14.64,
+      "phi_1000km": 47.87,
+      "phi_moi_don_dung_han": 346.51
+    }
+  ],
+  "method": [
+    {
+      "method": "Same Day",
+      "so_don": 1861.0,
+      "hua_TB": 1.13,
+      "thuc_te_TB": 1.42,
+      "lech_TB": 0.28,
+      "tre_pct": 24.5,
+      "phi_TB": 136.58,
+      "rating": 3.84,
+      "lech_pct_so_voi_hua": 24.93,
+      "do_tre_khi_tre": 1.18
+    },
+    {
+      "method": "Express",
+      "so_don": 9696.0,
+      "hua_TB": 3.02,
+      "thuc_te_TB": 3.61,
+      "lech_TB": 0.58,
+      "tre_pct": 43.41,
+      "phi_TB": 107.58,
+      "rating": 3.57,
+      "lech_pct_so_voi_hua": 19.31,
+      "do_tre_khi_tre": 1.42
+    },
+    {
+      "method": "Standard",
+      "so_don": 17027.0,
+      "hua_TB": 5.42,
+      "thuc_te_TB": 6.28,
+      "lech_TB": 0.85,
+      "tre_pct": 54.84,
+      "phi_TB": 71.55,
+      "rating": 3.4,
+      "lech_pct_so_voi_hua": 15.72,
+      "do_tre_khi_tre": 1.74
+    },
+    {
+      "method": "Economy",
+      "so_don": 5577.0,
+      "hua_TB": 9.27,
+      "thuc_te_TB": 10.56,
+      "lech_TB": 1.29,
+      "tre_pct": 61.7,
+      "phi_TB": 48.91,
+      "rating": 3.28,
+      "lech_pct_so_voi_hua": 13.9,
+      "do_tre_khi_tre": 2.42
+    },
+    {
+      "method": "International",
+      "so_don": 15839.0,
+      "hua_TB": 11.64,
+      "thuc_te_TB": 13.51,
+      "lech_TB": 1.86,
+      "tre_pct": 67.67,
+      "phi_TB": 204.4,
+      "rating": 3.2,
+      "lech_pct_so_voi_hua": 16.01,
+      "do_tre_khi_tre": 3.07
+    }
+  ],
+  "weather": [
+    {
+      "row": "0",
+      "weather": "Snow",
+      "orders": 4913.0,
+      "mean_days": 10.33,
+      "median_days": 9.0,
+      "q25_days": 6.0,
+      "q75_days": 15.0,
+      "min_days": 0.0,
+      "max_days": 27.0,
+      "mean_rating": 2.79,
+      "median_rating": 3.0,
+      "q25_rating": 2.0,
+      "q75_rating": 3.0,
+      "late_rate_pct": 93.51
+    },
+    {
+      "row": "1",
+      "weather": "Storm",
+      "orders": 4991.0,
+      "mean_days": 10.06,
+      "median_days": 9.0,
+      "q25_days": 6.0,
+      "q75_days": 15.0,
+      "min_days": 0.0,
+      "max_days": 25.0,
+      "mean_rating": 2.83,
+      "median_rating": 3.0,
+      "q25_rating": 2.0,
+      "q75_rating": 3.0,
+      "late_rate_pct": 91.0
+    },
+    {
+      "row": "2",
+      "weather": "Rain",
+      "orders": 9142.0,
+      "mean_days": 8.55,
+      "median_days": 8.0,
+      "q25_days": 5.0,
+      "q75_days": 12.0,
+      "min_days": 0.0,
+      "max_days": 22.0,
+      "mean_rating": 3.22,
+      "median_rating": 3.0,
+      "q25_rating": 3.0,
+      "q75_rating": 4.0,
+      "late_rate_pct": 66.64
+    },
+    {
+      "row": "3",
+      "weather": "Extreme Heat",
+      "orders": 3440.0,
+      "mean_days": 8.14,
+      "median_days": 7.0,
+      "q25_days": 5.0,
+      "q75_days": 12.0,
+      "min_days": 0.0,
+      "max_days": 21.0,
+      "mean_rating": 3.38,
+      "median_rating": 3.0,
+      "q25_rating": 3.0,
+      "q75_rating": 4.0,
+      "late_rate_pct": 56.42
+    },
+    {
+      "row": "4",
+      "weather": "Cloudy",
+      "orders": 12582.0,
+      "mean_days": 7.87,
+      "median_days": 7.0,
+      "q25_days": 4.0,
+      "q75_days": 11.0,
+      "min_days": 0.0,
+      "max_days": 22.0,
+      "mean_rating": 3.54,
+      "median_rating": 4.0,
+      "q25_rating": 3.0,
+      "q75_rating": 4.0,
+      "late_rate_pct": 45.87
+    },
+    {
+      "row": "5",
+      "weather": "Clear",
+      "orders": 14932.0,
+      "mean_days": 7.44,
+      "median_days": 7.0,
+      "q25_days": 4.0,
+      "q75_days": 11.0,
+      "min_days": 0.0,
+      "max_days": 21.0,
+      "mean_rating": 3.7,
+      "median_rating": 4.0,
+      "q25_rating": 3.0,
+      "q75_rating": 4.0,
+      "late_rate_pct": 34.97
+    }
+  ],
+  "monthly": [
+    {
+      "_index": 0.0,
+      "order_month": "2026-01",
+      "orders": 4303.0,
+      "order_value": 761504.76,
+      "shipping_cost": 512637.66,
+      "late_rate_pct": 56.73,
+      "days_in_month": 31.0,
+      "orders_per_day": 138.81,
+      "aov": 176.97,
+      "expected_orders": 4246.58
+    },
+    {
+      "_index": 1.0,
+      "order_month": "2026-02",
+      "orders": 3859.0,
+      "order_value": 697000.25,
+      "shipping_cost": 460213.46,
+      "late_rate_pct": 56.18,
+      "days_in_month": 28.0,
+      "orders_per_day": 137.82,
+      "aov": 180.62,
+      "expected_orders": 3835.62
+    },
+    {
+      "_index": 2.0,
+      "order_month": "2026-03",
+      "orders": 4219.0,
+      "order_value": 748637.1,
+      "shipping_cost": 527435.61,
+      "late_rate_pct": 57.74,
+      "days_in_month": 31.0,
+      "orders_per_day": 136.1,
+      "aov": 177.44,
+      "expected_orders": 4246.58
+    },
+    {
+      "_index": 3.0,
+      "order_month": "2026-04",
+      "orders": 4090.0,
+      "order_value": 723645.03,
+      "shipping_cost": 483845.3,
+      "late_rate_pct": 55.48,
+      "days_in_month": 30.0,
+      "orders_per_day": 136.33,
+      "aov": 176.93,
+      "expected_orders": 4109.59
+    },
+    {
+      "_index": 4.0,
+      "order_month": "2026-05",
+      "orders": 4253.0,
+      "order_value": 747052.64,
+      "shipping_cost": 506816.38,
+      "late_rate_pct": 55.49,
+      "days_in_month": 31.0,
+      "orders_per_day": 137.19,
+      "aov": 175.65,
+      "expected_orders": 4246.58
+    },
+    {
+      "_index": 5.0,
+      "order_month": "2026-06",
+      "orders": 4118.0,
+      "order_value": 725204.3,
+      "shipping_cost": 492372.54,
+      "late_rate_pct": 56.14,
+      "days_in_month": 30.0,
+      "orders_per_day": 137.27,
+      "aov": 176.11,
+      "expected_orders": 4109.59
+    },
+    {
+      "_index": 6.0,
+      "order_month": "2026-07",
+      "orders": 4319.0,
+      "order_value": 763134.09,
+      "shipping_cost": 527849.83,
+      "late_rate_pct": 56.73,
+      "days_in_month": 31.0,
+      "orders_per_day": 139.32,
+      "aov": 176.69,
+      "expected_orders": 4246.58
+    },
+    {
+      "_index": 7.0,
+      "order_month": "2026-08",
+      "orders": 4284.0,
+      "order_value": 764872.41,
+      "shipping_cost": 509970.22,
+      "late_rate_pct": 55.7,
+      "days_in_month": 31.0,
+      "orders_per_day": 138.19,
+      "aov": 178.54,
+      "expected_orders": 4246.58
+    },
+    {
+      "_index": 8.0,
+      "order_month": "2026-09",
+      "orders": 4030.0,
+      "order_value": 704777.36,
+      "shipping_cost": 492678.51,
+      "late_rate_pct": 56.13,
+      "days_in_month": 30.0,
+      "orders_per_day": 134.33,
+      "aov": 174.88,
+      "expected_orders": 4109.59
+    },
+    {
+      "_index": 9.0,
+      "order_month": "2026-10",
+      "orders": 4170.0,
+      "order_value": 741826.21,
+      "shipping_cost": 498348.03,
+      "late_rate_pct": 56.59,
+      "days_in_month": 31.0,
+      "orders_per_day": 134.52,
+      "aov": 177.9,
+      "expected_orders": 4246.58
+    },
+    {
+      "_index": 10.0,
+      "order_month": "2026-11",
+      "orders": 4065.0,
+      "order_value": 733027.77,
+      "shipping_cost": 493001.76,
+      "late_rate_pct": 56.51,
+      "days_in_month": 30.0,
+      "orders_per_day": 135.5,
+      "aov": 180.33,
+      "expected_orders": 4109.59
+    },
+    {
+      "_index": 11.0,
+      "order_month": "2026-12",
+      "orders": 4290.0,
+      "order_value": 785173.41,
+      "shipping_cost": 520607.61,
+      "late_rate_pct": 56.43,
+      "days_in_month": 31.0,
+      "orders_per_day": 138.39,
+      "aov": 183.02,
+      "expected_orders": 4246.58
+    }
+  ],
+  "warehouse": [
+    {
+      "_index": 0.0,
+      "warehouse": "WH-008",
+      "warehouse_city": "Sydney",
+      "warehouse_label": "WH-008 (Sydney)",
+      "orders": 3980.0,
+      "late_orders": 2292.0,
+      "avg_delay_days": 1.19,
+      "avg_proc_hours": 14.13,
+      "late_rate_pct": 57.59,
+      "late_ci_lo_pct": 56.05,
+      "late_ci_hi_pct": 59.12
+    },
+    {
+      "_index": 1.0,
+      "warehouse": "WH-007",
+      "warehouse_city": "Paris",
+      "warehouse_label": "WH-007 (Paris)",
+      "orders": 3990.0,
+      "late_orders": 2279.0,
+      "avg_delay_days": 1.18,
+      "avg_proc_hours": 14.5,
+      "late_rate_pct": 57.12,
+      "late_ci_lo_pct": 55.58,
+      "late_ci_hi_pct": 58.65
+    },
+    {
+      "_index": 2.0,
+      "warehouse": "WH-005",
+      "warehouse_city": "London",
+      "warehouse_label": "WH-005 (London)",
+      "orders": 4923.0,
+      "late_orders": 2806.0,
+      "avg_delay_days": 1.14,
+      "avg_proc_hours": 14.4,
+      "late_rate_pct": 57.0,
+      "late_ci_lo_pct": 55.61,
+      "late_ci_hi_pct": 58.37
+    },
+    {
+      "_index": 3.0,
+      "warehouse": "WH-001",
+      "warehouse_city": "New York",
+      "warehouse_label": "WH-001 (New York)",
+      "orders": 7597.0,
+      "late_orders": 4311.0,
+      "avg_delay_days": 1.18,
+      "avg_proc_hours": 14.51,
+      "late_rate_pct": 56.75,
+      "late_ci_lo_pct": 55.63,
+      "late_ci_hi_pct": 57.86
+    },
+    {
+      "_index": 4.0,
+      "warehouse": "WH-006",
+      "warehouse_city": "Berlin",
+      "warehouse_label": "WH-006 (Berlin)",
+      "orders": 4931.0,
+      "late_orders": 2769.0,
+      "avg_delay_days": 1.14,
+      "avg_proc_hours": 14.46,
+      "late_rate_pct": 56.15,
+      "late_ci_lo_pct": 54.77,
+      "late_ci_hi_pct": 57.53
+    },
+    {
+      "_index": 5.0,
+      "warehouse": "WH-004",
+      "warehouse_city": "Toronto",
+      "warehouse_label": "WH-004 (Toronto)",
+      "orders": 4977.0,
+      "late_orders": 2792.0,
+      "avg_delay_days": 1.14,
+      "avg_proc_hours": 14.6,
+      "late_rate_pct": 56.1,
+      "late_ci_lo_pct": 54.72,
+      "late_ci_hi_pct": 57.47
+    },
+    {
+      "_index": 6.0,
+      "warehouse": "WH-003",
+      "warehouse_city": "Chicago",
+      "warehouse_label": "WH-003 (Chicago)",
+      "orders": 5960.0,
+      "late_orders": 3339.0,
+      "avg_delay_days": 1.15,
+      "avg_proc_hours": 14.31,
+      "late_rate_pct": 56.02,
+      "late_ci_lo_pct": 54.76,
+      "late_ci_hi_pct": 57.28
+    },
+    {
+      "_index": 7.0,
+      "warehouse": "WH-009",
+      "warehouse_city": "Dubai",
+      "warehouse_label": "WH-009 (Dubai)",
+      "orders": 3606.0,
+      "late_orders": 2015.0,
+      "avg_delay_days": 1.13,
+      "avg_proc_hours": 14.41,
+      "late_rate_pct": 55.88,
+      "late_ci_lo_pct": 54.25,
+      "late_ci_hi_pct": 57.49
+    },
+    {
+      "_index": 8.0,
+      "warehouse": "WH-002",
+      "warehouse_city": "Los Angeles",
+      "warehouse_label": "WH-002 (Los Angeles)",
+      "orders": 7534.0,
+      "late_orders": 4200.0,
+      "avg_delay_days": 1.12,
+      "avg_proc_hours": 14.42,
+      "late_rate_pct": 55.75,
+      "late_ci_lo_pct": 54.62,
+      "late_ci_hi_pct": 56.87
+    },
+    {
+      "_index": 9.0,
+      "warehouse": "WH-010",
+      "warehouse_city": "Singapore",
+      "warehouse_label": "WH-010 (Singapore)",
+      "orders": 2502.0,
+      "late_orders": 1359.0,
+      "avg_delay_days": 1.12,
+      "avg_proc_hours": 14.23,
+      "late_rate_pct": 54.32,
+      "late_ci_lo_pct": 52.36,
+      "late_ci_hi_pct": 56.26
+    }
+  ],
+  "rating_distribution": [
+    {
+      "customer_rating": "Clear",
+      "1": 1.0,
+      "2": 11.4,
+      "3": 23.8,
+      "4": 44.2,
+      "5": 19.4
+    },
+    {
+      "customer_rating": "Cloudy",
+      "1": 1.4,
+      "2": 15.7,
+      "3": 27.1,
+      "4": 39.4,
+      "5": 16.4
+    },
+    {
+      "customer_rating": "Extreme Heat",
+      "1": 1.9,
+      "2": 18.6,
+      "3": 32.5,
+      "4": 34.1,
+      "5": 13.0
+    },
+    {
+      "customer_rating": "Rain",
+      "1": 2.1,
+      "2": 22.6,
+      "3": 36.4,
+      "4": 29.0,
+      "5": 10.0
+    },
+    {
+      "customer_rating": "Storm",
+      "1": 3.7,
+      "2": 32.2,
+      "3": 44.4,
+      "4": 16.6,
+      "5": 3.0
+    },
+    {
+      "customer_rating": "Snow",
+      "1": 3.8,
+      "2": 33.1,
+      "3": 45.5,
+      "4": 15.2,
+      "5": 2.4
+    }
+  ],
+  "rating_conditional": [
+    {
+      "_index": "Clear",
+      "Đúng/sớm hạn": 4.2,
+      "Trễ hạn": 2.76
+    },
+    {
+      "_index": "Cloudy",
+      "Đúng/sớm hạn": 4.22,
+      "Trễ hạn": 2.73
+    },
+    {
+      "_index": "Extreme Heat",
+      "Đúng/sớm hạn": 4.21,
+      "Trễ hạn": 2.74
+    },
+    {
+      "_index": "Rain",
+      "Đúng/sớm hạn": 4.19,
+      "Trễ hạn": 2.73
+    },
+    {
+      "_index": "Storm",
+      "Đúng/sớm hạn": 4.21,
+      "Trễ hạn": 2.69
+    },
+    {
+      "_index": "Snow",
+      "Đúng/sớm hạn": 4.22,
+      "Trễ hạn": 2.69
+    }
+  ],
+  "category": [
+    {
+      "_index": 0.0,
+      "product_category": "Fashion",
+      "orders": 7158.0,
+      "returned_orders": 1339.0,
+      "return_rate_pct": 18.71,
+      "ci_lo_pct": 17.82,
+      "ci_hi_pct": 19.63,
+      "above_avg_sig": "True"
+    },
+    {
+      "_index": 1.0,
+      "product_category": "Electronics",
+      "orders": 7406.0,
+      "returned_orders": 1354.0,
+      "return_rate_pct": 18.28,
+      "ci_lo_pct": 17.42,
+      "ci_hi_pct": 19.18,
+      "above_avg_sig": "True"
+    },
+    {
+      "_index": 2.0,
+      "product_category": "Pet Supplies",
+      "orders": 2468.0,
+      "returned_orders": 446.0,
+      "return_rate_pct": 18.07,
+      "ci_lo_pct": 16.6,
+      "ci_hi_pct": 19.64,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 3.0,
+      "product_category": "Automotive",
+      "orders": 2908.0,
+      "returned_orders": 502.0,
+      "return_rate_pct": 17.26,
+      "ci_lo_pct": 15.93,
+      "ci_hi_pct": 18.68,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 4.0,
+      "product_category": "Office Supplies",
+      "orders": 2953.0,
+      "returned_orders": 507.0,
+      "return_rate_pct": 17.17,
+      "ci_lo_pct": 15.85,
+      "ci_hi_pct": 18.57,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 5.0,
+      "product_category": "Health & Personal Care",
+      "orders": 3061.0,
+      "returned_orders": 522.0,
+      "return_rate_pct": 17.05,
+      "ci_lo_pct": 15.76,
+      "ci_hi_pct": 18.43,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 6.0,
+      "product_category": "Beauty",
+      "orders": 3976.0,
+      "returned_orders": 665.0,
+      "return_rate_pct": 16.73,
+      "ci_lo_pct": 15.6,
+      "ci_hi_pct": 17.92,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 7.0,
+      "product_category": "Grocery",
+      "orders": 4054.0,
+      "returned_orders": 678.0,
+      "return_rate_pct": 16.72,
+      "ci_lo_pct": 15.61,
+      "ci_hi_pct": 17.9,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 8.0,
+      "product_category": "Sports & Fitness",
+      "orders": 3466.0,
+      "returned_orders": 576.0,
+      "return_rate_pct": 16.62,
+      "ci_lo_pct": 15.42,
+      "ci_hi_pct": 17.89,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 9.0,
+      "product_category": "Home & Kitchen",
+      "orders": 5902.0,
+      "returned_orders": 978.0,
+      "return_rate_pct": 16.57,
+      "ci_lo_pct": 15.64,
+      "ci_hi_pct": 17.54,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 10.0,
+      "product_category": "Books",
+      "orders": 3598.0,
+      "returned_orders": 589.0,
+      "return_rate_pct": 16.37,
+      "ci_lo_pct": 15.2,
+      "ci_hi_pct": 17.61,
+      "above_avg_sig": "False"
+    },
+    {
+      "_index": 11.0,
+      "product_category": "Toys",
+      "orders": 3050.0,
+      "returned_orders": 469.0,
+      "return_rate_pct": 15.38,
+      "ci_lo_pct": 14.14,
+      "ci_hi_pct": 16.7,
+      "above_avg_sig": "False"
+    }
+  ],
+  "reasons": [
+    {
+      "_index": 0.0,
+      "return_reason": "Product Defect",
+      "count": 2184.0,
+      "late_share_pct": 75.82,
+      "share_pct": 25.32
+    },
+    {
+      "_index": 1.0,
+      "return_reason": "Damaged Package",
+      "count": 1511.0,
+      "late_share_pct": 75.58,
+      "share_pct": 17.52
+    },
+    {
+      "_index": 2.0,
+      "return_reason": "Not as Described",
+      "count": 1313.0,
+      "late_share_pct": 77.68,
+      "share_pct": 15.22
+    },
+    {
+      "_index": 3.0,
+      "return_reason": "Changed Mind",
+      "count": 1287.0,
+      "late_share_pct": 77.39,
+      "share_pct": 14.92
+    },
+    {
+      "_index": 4.0,
+      "return_reason": "Wrong Item",
+      "count": 1262.0,
+      "late_share_pct": 76.15,
+      "share_pct": 14.63
+    },
+    {
+      "_index": 5.0,
+      "return_reason": "Late Delivery",
+      "count": 1068.0,
+      "late_share_pct": 74.81,
+      "share_pct": 12.38
+    }
+  ],
+  "cities": [
+    {
+      "_index": 0.0,
+      "location_label": "Pune (India)",
+      "orders": 516.0,
+      "late_orders": 383.0,
+      "late_rate_pct": 74.22,
+      "ci_lo_pct": 70.28,
+      "ci_hi_pct": 77.81,
+      "avg_shipping_cost": 203.31
+    },
+    {
+      "_index": 1.0,
+      "location_label": "Brasilia (Brazil)",
+      "orders": 247.0,
+      "late_orders": 182.0,
+      "late_rate_pct": 73.68,
+      "ci_lo_pct": 67.86,
+      "ci_hi_pct": 78.78,
+      "avg_shipping_cost": 199.07
+    },
+    {
+      "_index": 2.0,
+      "location_label": "Salvador (Brazil)",
+      "orders": 263.0,
+      "late_orders": 190.0,
+      "late_rate_pct": 72.24,
+      "ci_lo_pct": 66.54,
+      "ci_hi_pct": 77.31,
+      "avg_shipping_cost": 197.45
+    },
+    {
+      "_index": 3.0,
+      "location_label": "Ahmedabad (India)",
+      "orders": 488.0,
+      "late_orders": 343.0,
+      "late_rate_pct": 70.29,
+      "ci_lo_pct": 66.09,
+      "ci_hi_pct": 74.17,
+      "avg_shipping_cost": 212.0
+    },
+    {
+      "_index": 4.0,
+      "location_label": "Islamabad (Pakistan)",
+      "orders": 395.0,
+      "late_orders": 277.0,
+      "late_rate_pct": 70.13,
+      "ci_lo_pct": 65.44,
+      "ci_hi_pct": 74.43,
+      "avg_shipping_cost": 204.01
+    },
+    {
+      "_index": 5.0,
+      "location_label": "Mumbai (India)",
+      "orders": 489.0,
+      "late_orders": 339.0,
+      "late_rate_pct": 69.33,
+      "ci_lo_pct": 65.1,
+      "ci_hi_pct": 73.25,
+      "avg_shipping_cost": 195.4
+    },
+    {
+      "_index": 6.0,
+      "location_label": "Rio de Janeiro (Brazil)",
+      "orders": 249.0,
+      "late_orders": 172.0,
+      "late_rate_pct": 69.08,
+      "ci_lo_pct": 63.08,
+      "ci_hi_pct": 74.49,
+      "avg_shipping_cost": 204.26
+    },
+    {
+      "_index": 7.0,
+      "location_label": "Delhi (India)",
+      "orders": 472.0,
+      "late_orders": 324.0,
+      "late_rate_pct": 68.64,
+      "ci_lo_pct": 64.32,
+      "ci_hi_pct": 72.66,
+      "avg_shipping_cost": 197.08
+    },
+    {
+      "_index": 8.0,
+      "location_label": "Hyderabad (India)",
+      "orders": 508.0,
+      "late_orders": 348.0,
+      "late_rate_pct": 68.5,
+      "ci_lo_pct": 64.34,
+      "ci_hi_pct": 72.39,
+      "avg_shipping_cost": 198.82
+    },
+    {
+      "_index": 9.0,
+      "location_label": "Chennai (India)",
+      "orders": 523.0,
+      "late_orders": 358.0,
+      "late_rate_pct": 68.45,
+      "ci_lo_pct": 64.35,
+      "ci_hi_pct": 72.29,
+      "avg_shipping_cost": 199.02
+    }
+  ],
+  "countries": [
+    {
+      "_index": 0.0,
+      "country": "Brazil",
+      "orders": 1021.0,
+      "late_orders": 722.0,
+      "avg_shipping_cost": 199.17,
+      "late_rate_pct": 70.71,
+      "ci_lo_pct": 67.85,
+      "ci_hi_pct": 73.42
+    },
+    {
+      "_index": 1.0,
+      "country": "India",
+      "orders": 3974.0,
+      "late_orders": 2742.0,
+      "avg_shipping_cost": 201.05,
+      "late_rate_pct": 69.0,
+      "ci_lo_pct": 67.54,
+      "ci_hi_pct": 70.42
+    },
+    {
+      "_index": 2.0,
+      "country": "Pakistan",
+      "orders": 2039.0,
+      "late_orders": 1378.0,
+      "avg_shipping_cost": 197.09,
+      "late_rate_pct": 67.58,
+      "ci_lo_pct": 65.52,
+      "ci_hi_pct": 69.58
+    },
+    {
+      "_index": 3.0,
+      "country": "Mexico",
+      "orders": 473.0,
+      "late_orders": 310.0,
+      "avg_shipping_cost": 188.84,
+      "late_rate_pct": 65.54,
+      "ci_lo_pct": 61.15,
+      "ci_hi_pct": 69.68
+    },
+    {
+      "_index": 4.0,
+      "country": "Singapore",
+      "orders": 1568.0,
+      "late_orders": 967.0,
+      "avg_shipping_cost": 155.21,
+      "late_rate_pct": 61.67,
+      "ci_lo_pct": 59.24,
+      "ci_hi_pct": 64.05
+    },
+    {
+      "_index": 5.0,
+      "country": "Japan",
+      "orders": 1980.0,
+      "late_orders": 1207.0,
+      "avg_shipping_cost": 146.22,
+      "late_rate_pct": 60.96,
+      "ci_lo_pct": 58.79,
+      "ci_hi_pct": 63.09
+    },
+    {
+      "_index": 6.0,
+      "country": "Saudi Arabia",
+      "orders": 1497.0,
+      "late_orders": 912.0,
+      "avg_shipping_cost": 148.64,
+      "late_rate_pct": 60.92,
+      "ci_lo_pct": 58.43,
+      "ci_hi_pct": 63.36
+    },
+    {
+      "_index": 7.0,
+      "country": "Australia",
+      "orders": 2520.0,
+      "late_orders": 1526.0,
+      "avg_shipping_cost": 148.02,
+      "late_rate_pct": 60.56,
+      "ci_lo_pct": 58.63,
+      "ci_hi_pct": 62.45
+    },
+    {
+      "_index": 8.0,
+      "country": "United Arab Emirates",
+      "orders": 1477.0,
+      "late_orders": 874.0,
+      "avg_shipping_cost": 144.23,
+      "late_rate_pct": 59.17,
+      "ci_lo_pct": 56.65,
+      "ci_hi_pct": 61.65
+    },
+    {
+      "_index": 9.0,
+      "country": "United States",
+      "orders": 12535.0,
+      "late_orders": 7156.0,
+      "avg_shipping_cost": 119.59,
+      "late_rate_pct": 57.09,
+      "ci_lo_pct": 56.22,
+      "ci_hi_pct": 57.95
+    }
+  ],
+  "audit": [
+    {
+      "_index": 0.0,
+      "Mã": "R1",
+      "Quy tắc": "delivery_delay_days = max(thực tế − hứa, 0)",
+      "Vi phạm": 0.0,
+      "Cơ sở": 50000.0,
+      "Tỉ lệ vi phạm (%)": 0.0,
+      "Đánh giá": "✅ Đạt"
+    },
+    {
+      "_index": 1.0,
+      "Mã": "R2",
+      "Quy tắc": "late_delivery = (thực tế > hứa)",
+      "Vi phạm": 0.0,
+      "Cơ sở": 50000.0,
+      "Tỉ lệ vi phạm (%)": 0.0,
+      "Đánh giá": "✅ Đạt"
+    },
+    {
+      "_index": 2.0,
+      "Mã": "R3",
+      "Quy tắc": "Hứa 0 ngày ⇒ phương thức Same Day",
+      "Vi phạm": 0.0,
+      "Cơ sở": 50000.0,
+      "Tỉ lệ vi phạm (%)": 0.0,
+      "Đánh giá": "✅ Đạt"
+    },
+    {
+      "_index": 3.0,
+      "Mã": "R4",
+      "Quy tắc": "return_reason có giá trị ⇔ return_requested = Yes",
+      "Vi phạm": 0.0,
+      "Cơ sở": 50000.0,
+      "Tỉ lệ vi phạm (%)": 0.0,
+      "Đánh giá": "✅ Đạt"
+    },
+    {
+      "_index": 4.0,
+      "Mã": "R5",
+      "Quy tắc": "warehouse_id ↔ warehouse_city ánh xạ 1–1",
+      "Vi phạm": 0.0,
+      "Cơ sở": 10.0,
+      "Tỉ lệ vi phạm (%)": 0.0,
+      "Đánh giá": "✅ Đạt"
+    },
+    {
+      "_index": 5.0,
+      "Mã": "R6",
+      "Quy tắc": "Same Day phải hứa 0 ngày",
+      "Vi phạm": 1304.0,
+      "Cơ sở": 1861.0,
+      "Tỉ lệ vi phạm (%)": 70.07,
+      "Đánh giá": "⚠️ Bất thường nghiệp vụ"
+    },
+    {
+      "_index": 6.0,
+      "Mã": "R7",
+      "Quy tắc": "Same Day không đi xa quá 1,000 km",
+      "Vi phạm": 992.0,
+      "Cơ sở": 1861.0,
+      "Tỉ lệ vi phạm (%)": 53.3,
+      "Đánh giá": "⚠️ Bất thường nghiệp vụ"
+    },
+    {
+      "_index": 7.0,
+      "Mã": "R8",
+      "Quy tắc": "Đơn In Transit/Failed chưa có ngày giao thực tế",
+      "Vi phạm": 4010.0,
+      "Cơ sở": 4010.0,
+      "Tỉ lệ vi phạm (%)": 100.0,
+      "Đánh giá": "⚠️ Bất thường nghiệp vụ"
+    },
+    {
+      "_index": 8.0,
+      "Mã": "R9",
+      "Quy tắc": "Trạng thái Delayed ⇒ late_delivery = Yes",
+      "Vi phạm": 450.0,
+      "Cơ sở": 1806.0,
+      "Tỉ lệ vi phạm (%)": 24.92,
+      "Đánh giá": "⚠️ Bất thường nghiệp vụ"
+    },
+    {
+      "_index": 9.0,
+      "Mã": "R10",
+      "Quy tắc": "Lý do trả 'Late Delivery' ⇒ đơn thực sự trễ",
+      "Vi phạm": 269.0,
+      "Cơ sở": 1068.0,
+      "Tỉ lệ vi phạm (%)": 25.19,
+      "Đánh giá": "⚠️ Bất thường nghiệp vụ"
+    },
+    {
+      "_index": 10.0,
+      "Mã": "R11",
+      "Quy tắc": "Phí ship không chạm trần 500 USD",
+      "Vi phạm": 658.0,
+      "Cơ sở": 50000.0,
+      "Tỉ lệ vi phạm (%)": 1.32,
+      "Đánh giá": "⚠️ Dữ liệu bị chặn trần"
+    },
+    {
+      "_index": 11.0,
+      "Mã": "R12",
+      "Quy tắc": "Phí ship ≤ giá trị đơn",
+      "Vi phạm": 25841.0,
+      "Cơ sở": 50000.0,
+      "Tỉ lệ vi phạm (%)": 51.68,
+      "Đánh giá": "⚠️ Bất thường kinh tế đơn vị"
+    }
+  ],
+  "status": [
+    {
+      "late_delivery": "Delayed",
+      "No": 450.0,
+      "Yes": 1356.0,
+      "All": 1806.0
+    },
+    {
+      "late_delivery": "Delivered",
+      "No": 20282.0,
+      "Yes": 23902.0,
+      "All": 44184.0
+    },
+    {
+      "late_delivery": "Failed Delivery",
+      "No": 0.0,
+      "Yes": 3.0,
+      "All": 3.0
+    },
+    {
+      "late_delivery": "In Transit",
+      "No": 1106.0,
+      "Yes": 2901.0,
+      "All": 4007.0
+    },
+    {
+      "late_delivery": "All",
+      "No": 21838.0,
+      "Yes": 28162.0,
+      "All": 50000.0
+    }
+  ],
+  "outliers": [
+    {
+      "_index": 0.0,
+      "Biến": "Cân nặng (kg)",
+      "Cận dưới IQR": -3.12,
+      "Cận trên IQR": 6.04,
+      "Min": 0.1,
+      "Max": 52.19,
+      "Số ngoại lai": 4712.0,
+      "Tỉ lệ (%)": 9.42,
+      "Độ lệch (skew)": 4.0
+    },
+    {
+      "_index": 1.0,
+      "Biến": "Giá trị đơn (USD)",
+      "Cận dưới IQR": -187.94,
+      "Cận trên IQR": 389.83,
+      "Min": 10.0,
+      "Max": 3530.73,
+      "Số ngoại lai": 5926.0,
+      "Tỉ lệ (%)": 11.85,
+      "Độ lệch (skew)": 3.52
+    },
+    {
+      "_index": 2.0,
+      "Biến": "Khoảng cách (km)",
+      "Cận dưới IQR": -2671.77,
+      "Cận trên IQR": 7351.02,
+      "Min": 40.0,
+      "Max": 9553.6,
+      "Số ngoại lai": 656.0,
+      "Tỉ lệ (%)": 1.31,
+      "Độ lệch (skew)": 0.83
+    },
+    {
+      "_index": 3.0,
+      "Biến": "Phí ship (USD)",
+      "Cận dưới IQR": -149.53,
+      "Cận trên IQR": 357.6,
+      "Min": 4.05,
+      "Max": 500.0,
+      "Số ngoại lai": 2416.0,
+      "Tỉ lệ (%)": 4.83,
+      "Độ lệch (skew)": 1.49
+    },
+    {
+      "_index": 4.0,
+      "Biến": "Ngày giao thực tế",
+      "Cận dưới IQR": -5.5,
+      "Cận trên IQR": 22.5,
+      "Min": 0.0,
+      "Max": 27.0,
+      "Số ngoại lai": 61.0,
+      "Tỉ lệ (%)": 0.12,
+      "Độ lệch (skew)": 0.45
+    },
+    {
+      "_index": 5.0,
+      "Biến": "Giờ xử lý kho",
+      "Cận dưới IQR": -14.55,
+      "Cận trên IQR": 41.85,
+      "Min": 1.0,
+      "Max": 48.0,
+      "Số ngoại lai": 1044.0,
+      "Tỉ lệ (%)": 2.09,
+      "Độ lệch (skew)": 1.04
+    }
+  ],
+  "carrier_expected": [
+    {
+      "_index": "SwiftShip",
+      "thuc_te": 47.3,
+      "ky_vong": 56.5,
+      "chenh_lech": -9.2
+    },
+    {
+      "_index": "SpeedyCargo",
+      "thuc_te": 51.5,
+      "ky_vong": 57.0,
+      "chenh_lech": -5.5
+    },
+    {
+      "_index": "ParcelPro",
+      "thuc_te": 52.1,
+      "ky_vong": 56.0,
+      "chenh_lech": -3.9
+    },
+    {
+      "_index": "EagleCourier",
+      "thuc_te": 54.9,
+      "ky_vong": 56.1,
+      "chenh_lech": -1.2
+    },
+    {
+      "_index": "FastTrack Logistics",
+      "thuc_te": 56.6,
+      "ky_vong": 56.1,
+      "chenh_lech": 0.4
+    },
+    {
+      "_index": "BlueRoute",
+      "thuc_te": 61.0,
+      "ky_vong": 56.4,
+      "chenh_lech": 4.7
+    },
+    {
+      "_index": "PrimeDelivery",
+      "thuc_te": 61.5,
+      "ky_vong": 56.3,
+      "chenh_lech": 5.2
+    },
+    {
+      "_index": "GlobalExpress",
+      "thuc_te": 65.8,
+      "ky_vong": 56.2,
+      "chenh_lech": 9.6
+    }
+  ],
+  "carrier_delivered": [
+    {
+      "_index": "SwiftShip",
+      "tất cả đơn": 47.3,
+      "chỉ Delivered": 45.4,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "SpeedyCargo",
+      "tất cả đơn": 51.5,
+      "chỉ Delivered": 49.3,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "ParcelPro",
+      "tất cả đơn": 52.1,
+      "chỉ Delivered": 50.1,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "EagleCourier",
+      "tất cả đơn": 54.9,
+      "chỉ Delivered": 52.8,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "FastTrack Logistics",
+      "tất cả đơn": 56.6,
+      "chỉ Delivered": 54.6,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "BlueRoute",
+      "tất cả đơn": 61.0,
+      "chỉ Delivered": 58.6,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "PrimeDelivery",
+      "tất cả đơn": 61.5,
+      "chỉ Delivered": 59.1,
+      "thứ hạng giữ nguyên": "True"
+    },
+    {
+      "_index": "GlobalExpress",
+      "tất cả đơn": 65.8,
+      "chỉ Delivered": 63.2,
+      "thứ hạng giữ nguyên": "True"
+    }
+  ],
+  "buffer_p80": [
+    {
+      "_index": 5.0,
+      "mức": "P80",
+      "phương thức": "Same Day",
+      "buffer (ngày)": 1.0,
+      "hứa TB hiện tại": 1.1,
+      "hứa TB đề xuất": 2.1,
+      "% đúng hạn hiện tại": 75.5,
+      "% đúng hạn sau điều chỉnh": 95.8
+    },
+    {
+      "_index": 6.0,
+      "mức": "P80",
+      "phương thức": "Express",
+      "buffer (ngày)": 1.0,
+      "hứa TB hiện tại": 3.0,
+      "hứa TB đề xuất": 4.0,
+      "% đúng hạn hiện tại": 56.6,
+      "% đúng hạn sau điều chỉnh": 86.6
+    },
+    {
+      "_index": 7.0,
+      "mức": "P80",
+      "phương thức": "Standard",
+      "buffer (ngày)": 2.0,
+      "hứa TB hiện tại": 5.4,
+      "hứa TB đề xuất": 7.4,
+      "% đúng hạn hiện tại": 45.2,
+      "% đúng hạn sau điều chỉnh": 90.0
+    },
+    {
+      "_index": 8.0,
+      "mức": "P80",
+      "phương thức": "Economy",
+      "buffer (ngày)": 3.0,
+      "hứa TB hiện tại": 9.3,
+      "hứa TB đề xuất": 12.3,
+      "% đúng hạn hiện tại": 38.3,
+      "% đúng hạn sau điều chỉnh": 87.8
+    },
+    {
+      "_index": 9.0,
+      "mức": "P80",
+      "phương thức": "International",
+      "buffer (ngày)": 4.0,
+      "hứa TB hiện tại": 11.6,
+      "hứa TB đề xuất": 15.6,
+      "% đúng hạn hiện tại": 32.3,
+      "% đúng hạn sau điều chỉnh": 85.8
+    }
+  ],
+  "sensitivity": [
+    {
+      "_index": 0.0,
+      "assumption": "Tỉ lệ đơn chuyển hãng (S1)",
+      "value": "25%",
+      "final_late_pct": 46.33,
+      "total_cost_saved_usd": 940052.49
+    },
+    {
+      "_index": 1.0,
+      "assumption": "Tỉ lệ đơn chuyển hãng (S1)",
+      "value": "75%",
+      "final_late_pct": 43.4,
+      "total_cost_saved_usd": 969472.47
+    },
+    {
+      "_index": 2.0,
+      "assumption": "Số ngày đệm SLA (S2)",
+      "value": "1 ngày",
+      "final_late_pct": 49.17,
+      "total_cost_saved_usd": 911559.14
+    },
+    {
+      "_index": 3.0,
+      "assumption": "Số ngày đệm SLA (S2)",
+      "value": "3 ngày",
+      "final_late_pct": 41.83,
+      "total_cost_saved_usd": 985322.66
+    },
+    {
+      "_index": 4.0,
+      "assumption": "Tỉ lệ thu hồi đơn lỗ (S3)",
+      "value": "10%",
+      "final_late_pct": 44.87,
+      "total_cost_saved_usd": 395036.23
+    },
+    {
+      "_index": 5.0,
+      "assumption": "Tỉ lệ thu hồi đơn lỗ (S3)",
+      "value": "50%",
+      "final_late_pct": 44.87,
+      "total_cost_saved_usd": 1514488.74
+    }
+  ],
+  "solutions": [
+    {
+      "_index": 0.0,
+      "id": "S1",
+      "title": "Chuyển 50% đơn từ BlueRoute, PrimeDelivery, Gl...",
+      "target_segment": "9,426 đơn của 3 hãng trễ nhiều nhất (tải hãng ...",
+      "late_orders_saved": 1298.0,
+      "late_rate_drop_pct_pts": 2.6,
+      "cost_saved_usd": 26096.16
+    },
+    {
+      "_index": 1.0,
+      "id": "S2",
+      "title": "SLA động: cộng 2 ngày đệm vào ngày hứa khi dự ...",
+      "target_segment": "9,904 đơn gặp Tuyết/Bão (20% tổng đơn)",
+      "late_orders_saved": 4430.0,
+      "late_rate_drop_pct_pts": 8.86,
+      "cost_saved_usd": 89076.94
+    },
+    {
+      "_index": 2.0,
+      "id": "S3",
+      "title": "Giá trị đơn tối thiểu / phụ phí cho đơn có phí...",
+      "target_segment": "25,841 đơn lỗ phí ship · phần vượt $2.798.631",
+      "late_orders_saved": 0.0,
+      "late_rate_drop_pct_pts": 0.0,
+      "cost_saved_usd": 839589.38
+    }
+  ],
+  "geography_by_method": [
+    {
+      "_index": "Brazil",
+      "orders": 1021.0,
+      "late_rate_pct": 70.7,
+      "intl_share_pct": 40.4,
+      "late_intl_pct": 76.2,
+      "late_domestic_pct": 67.0
+    },
+    {
+      "_index": "India",
+      "orders": 3974.0,
+      "late_rate_pct": 69.0,
+      "intl_share_pct": 39.8,
+      "late_intl_pct": 74.7,
+      "late_domestic_pct": 65.3
+    },
+    {
+      "_index": "Pakistan",
+      "orders": 2039.0,
+      "late_rate_pct": 67.6,
+      "intl_share_pct": 38.9,
+      "late_intl_pct": 75.2,
+      "late_domestic_pct": 62.7
+    },
+    {
+      "_index": "Mexico",
+      "orders": 473.0,
+      "late_rate_pct": 65.5,
+      "intl_share_pct": 37.6,
+      "late_intl_pct": 73.0,
+      "late_domestic_pct": 61.0
+    },
+    {
+      "_index": "Singapore",
+      "orders": 1568.0,
+      "late_rate_pct": 61.7,
+      "intl_share_pct": 36.1,
+      "late_intl_pct": 71.2,
+      "late_domestic_pct": 56.3
+    },
+    {
+      "_index": "Japan",
+      "orders": 1980.0,
+      "late_rate_pct": 61.0,
+      "intl_share_pct": 36.1,
+      "late_intl_pct": 69.9,
+      "late_domestic_pct": 55.9
+    },
+    {
+      "_index": "Saudi Arabia",
+      "orders": 1497.0,
+      "late_rate_pct": 60.9,
+      "intl_share_pct": 36.6,
+      "late_intl_pct": 70.8,
+      "late_domestic_pct": 55.2
+    },
+    {
+      "_index": "Australia",
+      "orders": 2520.0,
+      "late_rate_pct": 60.6,
+      "intl_share_pct": 34.9,
+      "late_intl_pct": 70.8,
+      "late_domestic_pct": 55.1
+    },
+    {
+      "_index": "United Arab Emirates",
+      "orders": 1477.0,
+      "late_rate_pct": 59.2,
+      "intl_share_pct": 36.6,
+      "late_intl_pct": 66.7,
+      "late_domestic_pct": 54.8
+    },
+    {
+      "_index": "United States",
+      "orders": 12535.0,
+      "late_rate_pct": 57.1,
+      "intl_share_pct": 33.5,
+      "late_intl_pct": 67.6,
+      "late_domestic_pct": 51.8
+    },
+    {
+      "_index": "Canada",
+      "orders": 4934.0,
+      "late_rate_pct": 57.0,
+      "intl_share_pct": 32.9,
+      "late_intl_pct": 66.9,
+      "late_domestic_pct": 52.1
+    },
+    {
+      "_index": "Germany",
+      "orders": 3501.0,
+      "late_rate_pct": 48.7,
+      "intl_share_pct": 23.8,
+      "late_intl_pct": 64.6,
+      "late_domestic_pct": 43.8
+    },
+    {
+      "_index": "Spain",
+      "orders": 1420.0,
+      "late_rate_pct": 48.1,
+      "intl_share_pct": 23.9,
+      "late_intl_pct": 62.9,
+      "late_domestic_pct": 43.4
+    },
+    {
+      "_index": "France",
+      "orders": 3031.0,
+      "late_rate_pct": 47.5,
+      "intl_share_pct": 23.6,
+      "late_intl_pct": 58.6,
+      "late_domestic_pct": 44.1
+    },
+    {
+      "_index": "United Kingdom",
+      "orders": 4984.0,
+      "late_rate_pct": 47.1,
+      "intl_share_pct": 24.7,
+      "late_intl_pct": 60.0,
+      "late_domestic_pct": 42.8
+    },
+    {
+      "_index": "Netherlands",
+      "orders": 1483.0,
+      "late_rate_pct": 45.6,
+      "intl_share_pct": 22.4,
+      "late_intl_pct": 59.6,
+      "late_domestic_pct": 41.5
+    },
+    {
+      "_index": "Italy",
+      "orders": 1563.0,
+      "late_rate_pct": 45.1,
+      "intl_share_pct": 22.8,
+      "late_intl_pct": 53.8,
+      "late_domestic_pct": 42.5
+    }
+  ],
+  "correlations": {
+    "distance_pearson": 0.817,
+    "distance_spearman": 0.87,
+    "weight_pearson": 0.238,
+    "weight_spearman": 0.238,
+    "r2_distance": 0.668,
+    "r2_distance_method": 0.861,
+    "r2_full": 0.918,
+    "source_cell": 110
+  },
+  "provenance": {
+    "type": "saved_notebook_outputs",
+    "source_notebook": "analysis_and_dashboard.ipynb",
+    "csv_rerun": false,
+    "raw_csv_supplied": false,
+    "date_scope": "2026-01-01 / 2026-12-31",
+    "synthetic": true,
+    "city_minimum_orders": 200
+  }
+}

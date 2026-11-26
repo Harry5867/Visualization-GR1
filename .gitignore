@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
+
+references/

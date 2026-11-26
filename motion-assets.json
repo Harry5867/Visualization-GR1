@@ -1,0 +1,9 @@
+{
+  "tool": "Built-in image_gen.imagegen",
+  "edit_type": "precise-object-edit",
+  "input": "assets/warehouse-cover.png",
+  "generated_background": "assets/warehouse-empty.png",
+  "parcel_source": "Original warehouse-cover.png, clipped in CSS without repainting the parcel",
+  "prompt": "Use case: precise-object-edit. Edit target: the provided warm photorealistic warehouse image. Asset purpose: perfectly aligned clean background plate for an animated HTML slide; the existing foreground cardboard boxes will be overlaid separately later. Remove ONLY ALL cardboard parcels resting on the curved silver roller conveyor in the foreground and middle distance. Reconstruct the empty uninterrupted silver conveyor rollers underneath each removed parcel, following EXACTLY the original conveyor perspective, widths, rail outlines, curved path, metal reflections and warm sunlight. Keep the entire warehouse shelves, all boxes stored on shelves, teal cart, floor markings, windows, lighting, camera framing and every other object unchanged. Do not add any new objects or text. Preserve the original 3:2 aspect ratio, full image composition, and positions of conveyor edges. The conveyor must be completely empty and photorealistic.",
+  "motion": "25 second CSS loop with three staggered parcels, roller highlights, inactive-slide and document-hidden pause, reduced-motion and static-print fallbacks"
+}
