@@ -1,9 +1,9 @@
 {
   "version": "2026-11-26-light-full",
-  "slide_count": 37,
-  "focus_count": 22,
-  "focus_seconds": 645,
-  "full_suggested_seconds": 1095,
+  "slide_count": 35,
+  "focus_count": 21,
+  "focus_seconds": 620,
+  "full_suggested_seconds": 1040,
   "backgrounds": [
     "#FFFFFF",
     "#F3F6FA"
@@ -36,7 +36,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 10,
+      "slide": 9,
       "cell": 41,
       "output": 0,
       "asset": "assets/charts/cell-041-0.png",
@@ -44,7 +44,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 11,
+      "slide": 10,
       "cell": 44,
       "output": 0,
       "asset": "assets/charts/cell-044-0.png",
@@ -52,7 +52,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 12,
+      "slide": 11,
       "cell": 46,
       "output": 0,
       "asset": "assets/charts/cell-046-0.png",
@@ -60,7 +60,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 13,
+      "slide": 12,
       "cell": 48,
       "output": 1,
       "asset": "assets/charts/cell-048-1.png",
@@ -68,7 +68,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 14,
+      "slide": 13,
       "cell": 50,
       "output": 0,
       "asset": "assets/charts/cell-050-0.png",
@@ -76,7 +76,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 17,
+      "slide": 15,
       "cell": 64,
       "output": 0,
       "asset": "assets/charts/cell-064-0.png",
@@ -84,7 +84,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 18,
+      "slide": 16,
       "cell": 66,
       "output": 0,
       "asset": "assets/charts/cell-066-0.png",
@@ -92,7 +92,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 19,
+      "slide": 17,
       "cell": 70,
       "output": 0,
       "asset": "assets/charts/cell-070-0.png",
@@ -100,7 +100,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 20,
+      "slide": 18,
       "cell": 72,
       "output": 0,
       "asset": "assets/charts/cell-072-0.png",
@@ -108,7 +108,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 21,
+      "slide": 19,
       "cell": 74,
       "output": 0,
       "asset": "assets/charts/cell-074-0.png",
@@ -116,7 +116,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 22,
+      "slide": 20,
       "cell": 87,
       "output": 0,
       "asset": "assets/charts/cell-087-0.png",
@@ -124,7 +124,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 23,
+      "slide": 21,
       "cell": 89,
       "output": 1,
       "asset": "assets/charts/cell-089-1.png",
@@ -132,7 +132,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 24,
+      "slide": 22,
       "cell": 100,
       "output": 0,
       "asset": "assets/charts/cell-100-0.png",
@@ -140,7 +140,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 25,
+      "slide": 23,
       "cell": 104,
       "output": 0,
       "asset": "assets/charts/cell-104-0.png",
@@ -148,7 +148,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 26,
+      "slide": 24,
       "cell": 107,
       "output": 1,
       "asset": "assets/charts/cell-107-1.png",
@@ -156,7 +156,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 27,
+      "slide": 25,
       "cell": 111,
       "output": 0,
       "asset": "assets/charts/cell-111-0.png",
@@ -164,7 +164,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 28,
+      "slide": 26,
       "cell": 115,
       "output": 0,
       "asset": "assets/charts/cell-115-0.png",
@@ -172,7 +172,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 29,
+      "slide": 27,
       "cell": 121,
       "output": 0,
       "asset": "assets/charts/cell-121-0.png",
@@ -180,7 +180,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 31,
+      "slide": 29,
       "cell": 125,
       "output": 1,
       "asset": "assets/charts/cell-125-1.png",
@@ -188,7 +188,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 32,
+      "slide": 30,
       "cell": 130,
       "output": 0,
       "asset": "assets/charts/cell-130-0.png",
@@ -196,7 +196,7 @@
       "original_unchanged": true
     },
     {
-      "slide": 34,
+      "slide": 32,
       "cell": 132,
       "output": 0,
       "asset": "assets/charts/cell-132-0.png",

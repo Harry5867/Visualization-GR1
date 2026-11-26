@@ -6,8 +6,8 @@ Slide nhóm về trực quan hóa dữ liệu giao vận thương mại điện 
 
 **[Mở slide trực tuyến](https://harry5867.github.io/Visualization-GR1/)**
 
-- Bản đầy đủ: 43 slide, toàn bộ nền sáng.
-- Luồng 10–12 phút: 22 slide, chọn trong mục lục bằng phím **O**.
+- Bản đầy đủ: 35 slide, toàn bộ nền sáng.
+- Luồng 10–12 phút: 21 slide, chọn trong mục lục bằng phím **O**.
 - Bấm biểu đồ để phóng to hình gốc; có chế độ 1:1.
 - Mở `index.html` để xem offline; thư mục `assets` phải nằm cạnh file.
 
